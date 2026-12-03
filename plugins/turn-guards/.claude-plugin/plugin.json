@@ -1,0 +1,5 @@
+{
+  "name": "turn-guards",
+  "version": "0.1.0",
+  "description": "Loop, stall, and worklist guards for Claude Code with local status and per-guard controls."
+}

@@ -1,0 +1,24 @@
+{
+  "group": "transport",
+  "mode": "controls",
+  "cases": [
+    "transport-failure control: exhausted missing finish is terminal",
+    "transport-failure control: active tool timeout waits rather than retrying",
+    "transport-failure control: genuine abort is not mistaken for an intentional cut",
+    "transport-failure control: the same 60-copy managed fixture crosses the real verbatim threshold at four adjacent units",
+    "transport-failure control: serialized and missing-participant Agent schedules are rejected without two dual-actor fetches",
+    "transport-failure control: unrestricted cut rejects unrelated diagnostics, early or complete unit draws, unclean recovery wire, missing raw prefix and incomplete finish",
+    "transport-failure control: stock clean end_turn is accepted as finite native evidence",
+    "transport-failure control: stock terminal 529 is rejected as a clean completion",
+    "transport-failure control: stock missing-finish body is retried identically and completes"
+  ],
+  "count": 9,
+  "passed": true,
+  "exit": 0,
+  "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+  "command": "python3 -B qa/verify.py transport --control",
+  "obligations": [
+    "transport-failure"
+  ],
+  "controls_passed": true
+}

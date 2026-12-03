@@ -1,0 +1,27 @@
+{
+  "group": "requests",
+  "mode": "installed",
+  "cases": [
+    "transcript-and-wire installed: 3 actual POSTs across a stall stop and real tool result",
+    "transcript-and-wire installed: recovery cue appears on the next step and is absent from the later tool-result step",
+    "transcript-and-wire installed: native tool_use/result id and exactly one benign effect preserved",
+    "transcript-and-wire installed: 529 during recovery retried with the same corrected body (3 actual POSTs)",
+    "transcript-and-wire installed: one recovery correction occurs exactly once on both sides of the 529",
+    "transcript-and-wire installed: body EOF retry preserved one corrective instruction across six physical POSTs",
+    "transcript-and-wire installed: body EOF retry trimmed the native stall in every recovery copy",
+    "transcript-and-wire installed: three later sends omit the retired cue and share one cache-normalized native prefix hash",
+    "transcript-and-wire installed: three native Bash IDs and bounded sentinels occur exactly once",
+    "transcript-and-wire installed: byte-watchdog nonstream JSON retry followed the same checked tool steps",
+    "transcript-and-wire installed: byte-watchdog recovery kept the native stall trimmed and the quoted prompt unchanged",
+    "transcript-and-wire installed: byte-watchdog later sends omit the cue and share the cache-normalized native prefix hash",
+    "transcript-and-wire installed: byte-watchdog preserved each native tool ID and local sentinel exactly once"
+  ],
+  "count": 13,
+  "passed": true,
+  "exit": 0,
+  "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+  "command": "python3 -B qa/verify.py requests",
+  "obligations": [
+    "transcript-and-wire"
+  ]
+}

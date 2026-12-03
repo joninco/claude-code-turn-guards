@@ -1,0 +1,22 @@
+{
+  "group": "lifecycle",
+  "mode": "installed",
+  "cases": [
+    "bounded-escalation installed: ready loop cut preserves the transcript and recovers on the next request",
+    "bounded-escalation installed: removed Stop handler never arms and an after-cut pending does not wake an unrelated prompt",
+    "closeout-terminal installed: print-mode compaction ends with a visible user-only ui_log diagnostic",
+    "disable-restart-fork installed: all three toggles survive restart and fork inheritance leaves the parent unchanged",
+    "closeout-terminal installed: three strikes compact once and submit one continuation with a new prompt ID on the same logical budget",
+    "closeout-terminal installed: physical Escape during summary leaves no correction or automatic follow-up"
+  ],
+  "count": 6,
+  "passed": true,
+  "exit": 0,
+  "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+  "command": "python3 -B qa/verify.py lifecycle",
+  "obligations": [
+    "bounded-escalation",
+    "closeout-terminal",
+    "disable-restart-fork"
+  ]
+}

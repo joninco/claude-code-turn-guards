@@ -1,0 +1,28 @@
+{
+  "group": "streams",
+  "mode": "controls",
+  "cases": [
+    "legitimate-repetition-control: clean no-plugin smoke unchanged",
+    "legitimate-repetition-control: protected fenced repetition no-plugin baseline",
+    "legitimate-repetition-control: explicit repetition no-plugin baseline",
+    "loop-cut-prefix-control: stock finite loop reaches native finish",
+    "loop-cut-prefix-control: oracle rejects drained stream as a disconnect",
+    "loop-cut-prefix-control: oracle rejects display suppression in a damaged trace",
+    "loop-cut-prefix-control: terminal-hold close after every scheduled repetition rejected",
+    "socket-close-control: measured reset at the expected cut",
+    "socket-close-control: measured broken pipe at the expected cut",
+    "socket-close-control: unmeasured close with reset diagnostic rejected",
+    "socket-close-control: reset diagnostic for another request rejected",
+    "socket-close-control: additional unrelated error rejected"
+  ],
+  "count": 12,
+  "passed": true,
+  "exit": 0,
+  "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+  "command": "python3 -B qa/verify.py streams --control",
+  "obligations": [
+    "loop-cut-prefix",
+    "legitimate-repetition"
+  ],
+  "controls_passed": true
+}

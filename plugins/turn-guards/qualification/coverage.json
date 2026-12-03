@@ -1,0 +1,3282 @@
+{
+  "schema": 1,
+  "status": "qualified",
+  "qualification_result": "qualified",
+  "spec_sha256": "cb111a2a5cd740ad87805a93a69d19bf6e58d3f7d13acd46961343bdcae3fb6b",
+  "host": {
+    "version": "2.1.332",
+    "binary_sha256": "a2df1f41bb00250992926420d0063f89b127cb81abdd284dbefb80c50ff1d026",
+    "protocol": "Scripted loopback Messages API with streaming SSE and ordinary JSON responses",
+    "configuration": {
+      "provider": "isolated scripted loopback",
+      "policy": "ordinary local plugin and isolated machine policy for the managed probe",
+      "platform": "Linux",
+      "node": "22.23.1",
+      "python": "3.12.3",
+      "git": "2.43.0"
+    },
+    "mod_type_declarations": {
+      "tagged_source": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.332/mods/types/claude-code.d.ts",
+      "tagged_sha256": "b89f24fde1dd1ddfd08a5355a0cf1d1b8bbc25e9f7474c697fbe4d89dbb93c31",
+      "emitted_path": ".claude-plugin/types/claude-code/index.d.ts",
+      "emitted_sha256": "6b4affdbfe1dac358012190d564fa5c29e996df96c58e658fc9667e293c77343",
+      "measurement": "The stock CLI emitted its declaration file when loading a local plugin. The host behavior and the declaration file emitted by that binary define the qualified interface."
+    }
+  },
+  "files": {
+    ".claude-plugin/plugin.json": "16ef1ee5e7dc696170c574a6019d6510eeddd8e8a899798f59f1605ab5bea48f",
+    "hooks/hooks.json": "4ae2477f609ed3d053515cb3b9b6cf1a34c2dc6b6b5d2c9675c367094653475b",
+    "hooks/register.js": "19640afa1d540776655a9bf455ac9414ce436e6d3c0e64139e40fed7f3e417ac",
+    "hooks/state/bridge.py": "0b079766b137e463cf9bbc80434c3bc4b9dc3a9e986ee359be7cfdaf6f52aa3f",
+    "hooks/state/transition.mjs": "e4e6fe96718c24667a859cf6e527af2498222b300f47b56ec505a93e0a2b13a9",
+    "hooks/stop.py": "7b0b67f06120d0391ec2c43ff22a97ee69720c9acc8b04ec71f528e2abac47aa",
+    "package.json": "45ce966d4f8cc148e023dad7e3b6bb8314058840d6e60c730b94145eb615204c",
+    "qa/cases/lifecycle.py": "c14674f28fd7f8531f37dbfbd3d6adea1936658f084ee3b66bb20b49717fdec6",
+    "qa/cases/requests.py": "f5e32aa8487c70567f7c280a5e54627d85fbf6f8f12557727a2a42508ab11c13",
+    "qa/cases/stalls.py": "a5ec2533edf9d56725f1f8e2a790b64128b8f544ac9d9722fa23f636eae16284",
+    "qa/cases/streams.py": "f31c7c9b1d442485ed1ce28e113bb12f1a133be349198b1b3a84493cbd5c7db2",
+    "qa/cases/transport.py": "c97e046a5a8c99cc25ae650e0a5358106efd42fa25663bd51edb05a8efa96803",
+    "qa/cases/worklist.py": "1d5fa94e9db28f111a901af85213c0ace60382110d27d1952d7eaf59191973e5",
+    "qa/check_coverage.py": "083204169fec15e840de832127823daa55d7c55466568c294aba44404512f4ce",
+    "qa/driver.py": "ae29a8dd0076ec6c7e9889e43d5b82e8965f450858849da600d2fcc70721d5b4",
+    "qa/fixtures/replay-manifest.json": "a6501732478d3884e15007e4f2f183baa41135ac1d6e6840391d4842f5badf7c",
+    "qa/oracle.py": "4af38fd2bcb47c9ce1b9671511d68af98573f18b2d1a8af5cd18690d46300331",
+    "qa/replay.mjs": "44fe9cbe09bcbf49e29a21d2b298ee26cbfe9b0a1b89b7bb28df02ba72766bc8",
+    "qa/replay.test.mjs": "cbaf317c907fbc53e6ef32ed056b94850da356bf847dc332d6a057d34e56421f",
+    "qa/test_oracle.py": "1571671e43f8aa863a329913430a4ca62e0ad812ff369fbec08f3c0fd531f374",
+    "qa/verify.py": "9fa089f61dfdfbe5137f7c2c638d295e8f98a3316ea61a4fb9ed42804e3dc915",
+    "src/loop.js": "b600a1e838f70f2c87fd20b275ffe802cbae1c4319148206b32b4394a8393492",
+    "src/recovery.js": "6e79189e7157f21e7f6549accfd8ab25da6154305914950665ccaf5154403f3f",
+    "src/request.js": "8b336f0fb8a4c9117d96f00e0b23ce8bfff7dba21c5eb1c81b6c42c63db67463",
+    "src/stall.js": "516d6a06216d17f1ca2ca742011203d35e8cdc03c1f8bb15870dbba765fca61f",
+    "src/stream.js": "1066dffc8b32b47326d4e4076dd2ab691aa0d6e144fca73ffc39ae65108bfc3f",
+    "src/transport.js": "1b12427edecd914b99c06c6d231f587870a0733f01b11d6885b87f8f09ebc235",
+    "src/worklist.js": "5d47ad01ae8c7a0fae738a4492b4b6c7c523db56655f09aedc84fed3b3f3acc5"
+  },
+  "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+  "evidence": {
+    "streams-installed": {
+      "command": "python3 -B qa/verify.py streams",
+      "exit": 0,
+      "group": "streams",
+      "mode": "installed",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "cases": [
+        "legitimate-repetition-installed: clean repeated smoke and native stop_reason unchanged",
+        "legitimate-repetition-installed: protected fenced repetition matches absent baseline",
+        "legitimate-repetition-installed: explicit repetition request completes",
+        "loop-cut-prefix-installed: early peer close before message_stop",
+        "loop-cut-prefix-installed: peer close preceded the scheduled repetition end",
+        "loop-cut-prefix-installed: exactly one cleaned recovery follow-up",
+        "loop-cut-prefix-installed: native full cut prefix retained",
+        "loop-cut-prefix-installed: two interleaved tool inputs delivered",
+        "loop-cut-prefix-installed: two malformed inputs separately terminated",
+        "loop-cut-prefix-installed: incomplete tool inputs have no sentinel effect",
+        "loop-cut-prefix-installed: complete sibling executes exactly once",
+        "loop-cut-prefix-installed: tool/loop close preceded the scheduled repetition end",
+        "loop-cut-prefix-installed: later loop cuts and recovers without prose tool execution"
+      ],
+      "obligations": [
+        "loop-cut-prefix",
+        "legitimate-repetition"
+      ],
+      "artifact": "artifacts/streams-installed.json",
+      "artifact_sha256": "33c046518180ebec107bc21831f1d3979b79fdd742d96e07c6676d0342bc497f"
+    },
+    "streams-controls": {
+      "command": "python3 -B qa/verify.py streams --control",
+      "exit": 0,
+      "group": "streams",
+      "mode": "controls",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "cases": [
+        "legitimate-repetition-control: clean no-plugin smoke unchanged",
+        "legitimate-repetition-control: protected fenced repetition no-plugin baseline",
+        "legitimate-repetition-control: explicit repetition no-plugin baseline",
+        "loop-cut-prefix-control: stock finite loop reaches native finish",
+        "loop-cut-prefix-control: oracle rejects drained stream as a disconnect",
+        "loop-cut-prefix-control: oracle rejects display suppression in a damaged trace",
+        "loop-cut-prefix-control: terminal-hold close after every scheduled repetition rejected",
+        "socket-close-control: measured reset at the expected cut",
+        "socket-close-control: measured broken pipe at the expected cut",
+        "socket-close-control: unmeasured close with reset diagnostic rejected",
+        "socket-close-control: reset diagnostic for another request rejected",
+        "socket-close-control: additional unrelated error rejected"
+      ],
+      "obligations": [
+        "loop-cut-prefix",
+        "legitimate-repetition"
+      ],
+      "artifact": "artifacts/streams-controls.json",
+      "artifact_sha256": "c397cd7434ac0277e54ea27866d0e4f14b0cb1c32133a53505ef9391a1929784"
+    },
+    "requests-installed": {
+      "command": "python3 -B qa/verify.py requests",
+      "exit": 0,
+      "group": "requests",
+      "mode": "installed",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "cases": [
+        "transcript-and-wire installed: 3 actual POSTs across a stall stop and real tool result",
+        "transcript-and-wire installed: recovery cue appears on the next step and is absent from the later tool-result step",
+        "transcript-and-wire installed: native tool_use/result id and exactly one benign effect preserved",
+        "transcript-and-wire installed: 529 during recovery retried with the same corrected body (3 actual POSTs)",
+        "transcript-and-wire installed: one recovery correction occurs exactly once on both sides of the 529",
+        "transcript-and-wire installed: body EOF retry preserved one corrective instruction across six physical POSTs",
+        "transcript-and-wire installed: body EOF retry trimmed the native stall in every recovery copy",
+        "transcript-and-wire installed: three later sends omit the retired cue and share one cache-normalized native prefix hash",
+        "transcript-and-wire installed: three native Bash IDs and bounded sentinels occur exactly once",
+        "transcript-and-wire installed: byte-watchdog nonstream JSON retry followed the same checked tool steps",
+        "transcript-and-wire installed: byte-watchdog recovery kept the native stall trimmed and the quoted prompt unchanged",
+        "transcript-and-wire installed: byte-watchdog later sends omit the cue and share the cache-normalized native prefix hash",
+        "transcript-and-wire installed: byte-watchdog preserved each native tool ID and local sentinel exactly once"
+      ],
+      "obligations": [
+        "transcript-and-wire"
+      ],
+      "artifact": "artifacts/requests-installed.json",
+      "artifact_sha256": "f6a39e4b5c911874ad72856a74d912f466e434a411a3af9639219685c1d8eecf"
+    },
+    "requests-controls": {
+      "command": "python3 -B qa/verify.py requests --control",
+      "exit": 0,
+      "group": "requests",
+      "mode": "controls",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "cases": [
+        "transcript-and-wire control: native text mutation is rejected by the ordered-view check",
+        "transcript-and-wire control: leaked recovery cue on a later step is rejected",
+        "transcript-and-wire control: retry with the cue omitted is rejected",
+        "transcript-and-wire control: recovery projection rejects an untrimmed native stall",
+        "transcript-and-wire control: recovery projection rejects a cue leaked into a later send",
+        "transcript-and-wire control: recovery projection rejects a physical recovery send without its cue",
+        "transcript-and-wire control: stock no-plugin recovery made one POST and cannot satisfy the six-POST acceptance",
+        "transcript-and-wire control: unguarded stall made exactly one POST with no tool effect",
+        "transcript-and-wire control: wrong tool-result id rejected by the mock Messages provider (1 admitted POSTs, 3 rejected continuation POSTs)",
+        "transcript-and-wire control: altered fixture signature rejected by the mock Messages provider (1 admitted POSTs, 3 rejected continuation POSTs)"
+      ],
+      "obligations": [
+        "transcript-and-wire"
+      ],
+      "artifact": "artifacts/requests-controls.json",
+      "artifact_sha256": "63895fa8713799c3665af1a3fa023aafc55b4ab72c2d235d3a1a32f3b202d3cc"
+    },
+    "stalls-installed": {
+      "command": "python3 -B qa/verify.py stalls",
+      "exit": 0,
+      "group": "stalls",
+      "mode": "installed",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "cases": [
+        "stalled-stop-shapes installed: colon tail receives neutral feedback and one actual recovery request",
+        "stalled-stop-shapes installed: transcript retains the raw colon while the follow-up request carries its trimmed prefix",
+        "stalled-stop-shapes installed: leaked-call feedback requires an actual tool and preserves one native effect",
+        "stalled-stop-shapes installed: stored leaked markup stays native while the following requests use the trimmed prefix",
+        "stalled-stop-shapes installed: clean complete sentence remains unchanged without an extra request",
+        "stalled-stop-shapes installed: empty after neutral correction ends without a second plugin steer",
+        "stalled-stop-shapes installed: persisted empty row and native empty-output fallback are distinguished from plugin recovery"
+      ],
+      "obligations": [
+        "stalled-stop-shapes"
+      ],
+      "artifact": "artifacts/stalls-installed.json",
+      "artifact_sha256": "fdd289925fb8e22f9c8745d52cd3784a2a17cd0ca2cacfb4dd8530360e464e01"
+    },
+    "stalls-controls": {
+      "command": "python3 -B qa/verify.py stalls --control",
+      "exit": 0,
+      "group": "stalls",
+      "mode": "controls",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "cases": [
+        "stalled-stop-shapes control: stock no-plugin colon tail stops prematurely in one actual request",
+        "stalled-stop-shapes control: stock clean completion is accepted unchanged in one actual request",
+        "stalled-stop-shapes control: fabricated cue without a native recovered row is rejected",
+        "stalled-stop-shapes control: reference tool-calling recovery is accepted",
+        "stalled-stop-shapes control: direct real-tool equivalents are accepted",
+        "stalled-stop-shapes control: markup echoes, execution claims, and neutral continuations are rejected"
+      ],
+      "obligations": [
+        "stalled-stop-shapes"
+      ],
+      "artifact": "artifacts/stalls-controls.json",
+      "artifact_sha256": "775e21467fd10f98a65f15b778de4da3e74d134514b72caa3c8449cbed41e430"
+    },
+    "worklist-installed": {
+      "command": "python3 -B qa/verify.py worklist",
+      "exit": 0,
+      "group": "worklist",
+      "mode": "installed",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "cases": [
+        "fresh-open-work installed: false final resumed through followup naming native task #1",
+        "fresh-open-work installed: 'Updated task #1 status' closed the last native item with exactly four requests",
+        "fresh-open-work installed: changed-task-snapshot: one unrelated physical send produced no fresh Stop feedback and kept the updated task open; the affirmative continuation made two physical sends and one new Stop cue naming the updated task",
+        "completion-credit installed: verified completion of one of two native tasks added exactly ten Stop continuations (22 versus 12)",
+        "completion-credit installed: exhaustion stayed within the explicit host cap and at most two closeouts (2)",
+        "fresh-open-work installed: approval question: stopped with the native task still open",
+        "fresh-open-work installed: clean no-list: clean stop without a fabricated work list"
+      ],
+      "obligations": [
+        "fresh-open-work",
+        "completion-credit"
+      ],
+      "artifact": "artifacts/worklist-installed.json",
+      "artifact_sha256": "eb87bc58e307e60800344b16d2c95cbfa626ede855e31aab1748f13cd45e8f50"
+    },
+    "worklist-controls": {
+      "command": "python3 -B qa/verify.py worklist --control",
+      "exit": 0,
+      "group": "worklist",
+      "mode": "controls",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "cases": [
+        "fresh-open-work control: stock no-plugin stops after a false final while native task #1 is pending",
+        "completion-credit control: prose 'Task complete.' is rejected without a successful native TaskUpdate",
+        "fresh-open-work control: changed-task-snapshot: rejected an unrelated prompt that rearmed changed work",
+        "fresh-open-work control: changed-task-snapshot: rejected a missed affirmative continuation"
+      ],
+      "obligations": [
+        "fresh-open-work",
+        "completion-credit"
+      ],
+      "artifact": "artifacts/worklist-controls.json",
+      "artifact_sha256": "921026050b85d32806c46820d358edc0c554cf0e33593e78e13627ac14081991"
+    },
+    "lifecycle-installed": {
+      "command": "python3 -B qa/verify.py lifecycle",
+      "exit": 0,
+      "group": "lifecycle",
+      "mode": "installed",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "cases": [
+        "bounded-escalation installed: ready loop cut preserves the transcript and recovers on the next request",
+        "bounded-escalation installed: removed Stop handler never arms and an after-cut pending does not wake an unrelated prompt",
+        "closeout-terminal installed: print-mode compaction ends with a visible user-only ui_log diagnostic",
+        "disable-restart-fork installed: all three toggles survive restart and fork inheritance leaves the parent unchanged",
+        "closeout-terminal installed: three strikes compact once and submit one continuation with a new prompt ID on the same logical budget",
+        "closeout-terminal installed: physical Escape during summary leaves no correction or automatic follow-up"
+      ],
+      "obligations": [
+        "bounded-escalation",
+        "closeout-terminal",
+        "disable-restart-fork"
+      ],
+      "artifact": "artifacts/lifecycle-installed.json",
+      "artifact_sha256": "0565c716a3f64dd074299e621c1c1f3228183ee6caab69baa9c50d421984679e"
+    },
+    "lifecycle-controls": {
+      "command": "python3 -B qa/verify.py lifecycle --control",
+      "exit": 0,
+      "group": "lifecycle",
+      "mode": "controls",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "cases": [
+        "bounded-escalation control: sibling context/reason/both/no-hook and stock eight-continuation cap",
+        "closeout-terminal control: interactive compact handoff, Escape cancellation, and one plugin continuation",
+        "closeout-terminal control: print-mode compaction refusal is visible and makes no followup",
+        "bounded-escalation control: oracle accepts a finite positive trace and rejects a wrong cut",
+        "disable-restart-fork control: live stock resume keeps identity and fork allocates a fresh session"
+      ],
+      "obligations": [
+        "bounded-escalation",
+        "closeout-terminal",
+        "disable-restart-fork"
+      ],
+      "artifact": "artifacts/lifecycle-controls.json",
+      "artifact_sha256": "2173efec204721faec7c02c894eba6ec2b38f8d9d3e377d6f077361dfcfd0872"
+    },
+    "transport-installed": {
+      "command": "python3 -B qa/verify.py transport",
+      "exit": 0,
+      "group": "transport",
+      "mode": "installed",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "cases": [
+        "transport-failure installed: clean completion matches with candidate off and on",
+        "transport-failure installed: missing finish retries one streaming POST and completes",
+        "transport-failure installed: no-finish two physical POSTs share one open main turn.step",
+        "transport-failure installed: 529 during recovery replays the identical corrected body",
+        "transport-failure installed: byte-idle stream closes once and retries with ordinary JSON",
+        "transport-failure installed: SSE on the non-streaming retry is rejected",
+        "transport-failure installed: long Bash tool settles once without an idle abort",
+        "transport-failure installed: implicit and explicit background Agent steps overlap without a cut",
+        "transport-failure installed: structured output tool remains unchanged off and on",
+        "transport-failure installed managed: timed 60-copy supported loop draw reaches native stop without a cut under withheld engine HTTP (isolated mount policy; no production organization enrollment claim)",
+        "transport-failure installed managed: local status remains visible with zero model requests",
+        "transport-failure installed managed: a restored stall-shaped response stays intact or gets one bounded local correction under withheld engine HTTP",
+        "transport-failure installed managed: TaskCreate remains available with a successful native task result under withheld engine HTTP",
+        "transport-failure installed: unrestricted supported loop draw closes early and makes one clean recovery",
+        "transport-failure installed: stall=off persists into a resumed session without model POSTs"
+      ],
+      "obligations": [
+        "transport-failure"
+      ],
+      "artifact": "artifacts/transport-installed.json",
+      "artifact_sha256": "e33fab486ed6b3c7c5ffd2c229d03e2e3601d952b41dab2d2758b523a575df11"
+    },
+    "transport-controls": {
+      "command": "python3 -B qa/verify.py transport --control",
+      "exit": 0,
+      "group": "transport",
+      "mode": "controls",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "cases": [
+        "transport-failure control: exhausted missing finish is terminal",
+        "transport-failure control: active tool timeout waits rather than retrying",
+        "transport-failure control: genuine abort is not mistaken for an intentional cut",
+        "transport-failure control: the same 60-copy managed fixture crosses the real verbatim threshold at four adjacent units",
+        "transport-failure control: serialized and missing-participant Agent schedules are rejected without two dual-actor fetches",
+        "transport-failure control: unrestricted cut rejects unrelated diagnostics, early or complete unit draws, unclean recovery wire, missing raw prefix and incomplete finish",
+        "transport-failure control: stock clean end_turn is accepted as finite native evidence",
+        "transport-failure control: stock terminal 529 is rejected as a clean completion",
+        "transport-failure control: stock missing-finish body is retried identically and completes"
+      ],
+      "obligations": [
+        "transport-failure"
+      ],
+      "artifact": "artifacts/transport-controls.json",
+      "artifact_sha256": "2a0b0d0adb474b663c89cb38a215c37a26de7509eb9018c93258af4794155b81"
+    }
+  },
+  "obligations": {
+    "loop-cut-prefix": {
+      "group": "streams",
+      "status": "qualified",
+      "positive": [
+        "streams-installed"
+      ],
+      "negative": [
+        "streams-controls"
+      ],
+      "reason": "The stock CLI with this build passed loop-cut-prefix-installed: early peer close before message_stop, loop-cut-prefix-installed: peer close preceded the scheduled repetition end, loop-cut-prefix-installed: exactly one cleaned recovery follow-up, loop-cut-prefix-installed: native full cut prefix retained, loop-cut-prefix-installed: two interleaved tool inputs delivered, loop-cut-prefix-installed: two malformed inputs separately terminated, loop-cut-prefix-installed: incomplete tool inputs have no sentinel effect, loop-cut-prefix-installed: complete sibling executes exactly once, loop-cut-prefix-installed: tool/loop close preceded the scheduled repetition end, loop-cut-prefix-installed: later loop cuts and recovers without prose tool execution. The matching damaged or unguarded control was rejected."
+    },
+    "legitimate-repetition": {
+      "group": "streams",
+      "status": "qualified",
+      "positive": [
+        "streams-installed"
+      ],
+      "negative": [
+        "streams-controls"
+      ],
+      "reason": "The stock CLI with this build passed legitimate-repetition-installed: clean repeated smoke and native stop_reason unchanged, legitimate-repetition-installed: protected fenced repetition matches absent baseline, legitimate-repetition-installed: explicit repetition request completes. The matching damaged or unguarded control was rejected."
+    },
+    "stalled-stop-shapes": {
+      "group": "stalls",
+      "status": "qualified",
+      "positive": [
+        "stalls-installed"
+      ],
+      "negative": [
+        "stalls-controls"
+      ],
+      "reason": "The stock CLI with this build passed stalled-stop-shapes installed: colon tail receives neutral feedback and one actual recovery request, stalled-stop-shapes installed: transcript retains the raw colon while the follow-up request carries its trimmed prefix, stalled-stop-shapes installed: leaked-call feedback requires an actual tool and preserves one native effect, stalled-stop-shapes installed: stored leaked markup stays native while the following requests use the trimmed prefix, stalled-stop-shapes installed: clean complete sentence remains unchanged without an extra request, stalled-stop-shapes installed: empty after neutral correction ends without a second plugin steer, stalled-stop-shapes installed: persisted empty row and native empty-output fallback are distinguished from plugin recovery. The matching damaged or unguarded control was rejected."
+    },
+    "bounded-escalation": {
+      "group": "lifecycle",
+      "status": "qualified",
+      "positive": [
+        "lifecycle-installed"
+      ],
+      "negative": [
+        "lifecycle-controls"
+      ],
+      "reason": "The stock CLI with this build passed bounded-escalation installed: ready loop cut preserves the transcript and recovers on the next request, bounded-escalation installed: removed Stop handler never arms and an after-cut pending does not wake an unrelated prompt. The matching damaged or unguarded control was rejected."
+    },
+    "fresh-open-work": {
+      "group": "worklist",
+      "status": "qualified",
+      "positive": [
+        "worklist-installed"
+      ],
+      "negative": [
+        "worklist-controls"
+      ],
+      "reason": "The stock CLI with this build passed fresh-open-work installed: false final resumed through followup naming native task #1, fresh-open-work installed: 'Updated task #1 status' closed the last native item with exactly four requests, fresh-open-work installed: changed-task-snapshot: one unrelated physical send produced no fresh Stop feedback and kept the updated task open; the affirmative continuation made two physical sends and one new Stop cue naming the updated task, fresh-open-work installed: approval question: stopped with the native task still open, fresh-open-work installed: clean no-list: clean stop without a fabricated work list. The matching damaged or unguarded control was rejected."
+    },
+    "completion-credit": {
+      "group": "worklist",
+      "status": "qualified",
+      "positive": [
+        "worklist-installed"
+      ],
+      "negative": [
+        "worklist-controls"
+      ],
+      "reason": "The stock CLI with this build passed completion-credit installed: verified completion of one of two native tasks added exactly ten Stop continuations (22 versus 12), completion-credit installed: exhaustion stayed within the explicit host cap and at most two closeouts (2). The matching damaged or unguarded control was rejected."
+    },
+    "closeout-terminal": {
+      "group": "lifecycle",
+      "status": "qualified",
+      "positive": [
+        "lifecycle-installed"
+      ],
+      "negative": [
+        "lifecycle-controls"
+      ],
+      "reason": "The stock CLI with this build passed closeout-terminal installed: print-mode compaction ends with a visible user-only ui_log diagnostic, closeout-terminal installed: three strikes compact once and submit one continuation with a new prompt ID on the same logical budget, closeout-terminal installed: physical Escape during summary leaves no correction or automatic follow-up. The matching damaged or unguarded control was rejected."
+    },
+    "disable-restart-fork": {
+      "group": "lifecycle",
+      "status": "qualified",
+      "positive": [
+        "lifecycle-installed"
+      ],
+      "negative": [
+        "lifecycle-controls"
+      ],
+      "reason": "The stock CLI with this build passed disable-restart-fork installed: all three toggles survive restart and fork inheritance leaves the parent unchanged. The matching damaged or unguarded control was rejected."
+    },
+    "transport-failure": {
+      "group": "transport",
+      "status": "qualified",
+      "positive": [
+        "transport-installed"
+      ],
+      "negative": [
+        "transport-controls"
+      ],
+      "reason": "The stock CLI with this build passed transport-failure installed: clean completion matches with candidate off and on, transport-failure installed: missing finish retries one streaming POST and completes, transport-failure installed: no-finish two physical POSTs share one open main turn.step, transport-failure installed: 529 during recovery replays the identical corrected body, transport-failure installed: byte-idle stream closes once and retries with ordinary JSON, transport-failure installed: SSE on the non-streaming retry is rejected, transport-failure installed: long Bash tool settles once without an idle abort, transport-failure installed: implicit and explicit background Agent steps overlap without a cut, transport-failure installed: structured output tool remains unchanged off and on, transport-failure installed managed: timed 60-copy supported loop draw reaches native stop without a cut under withheld engine HTTP (isolated mount policy; no production organization enrollment claim), transport-failure installed managed: local status remains visible with zero model requests, transport-failure installed managed: a restored stall-shaped response stays intact or gets one bounded local correction under withheld engine HTTP, transport-failure installed managed: TaskCreate remains available with a successful native task result under withheld engine HTTP, transport-failure installed: unrestricted supported loop draw closes early and makes one clean recovery, transport-failure installed: stall=off persists into a resumed session without model POSTs. The matching damaged or unguarded control was rejected."
+    },
+    "transcript-and-wire": {
+      "group": "requests",
+      "status": "qualified",
+      "positive": [
+        "requests-installed"
+      ],
+      "negative": [
+        "requests-controls"
+      ],
+      "reason": "The stock CLI with this build passed transcript-and-wire installed: 3 actual POSTs across a stall stop and real tool result, transcript-and-wire installed: recovery cue appears on the next step and is absent from the later tool-result step, transcript-and-wire installed: native tool_use/result id and exactly one benign effect preserved, transcript-and-wire installed: 529 during recovery retried with the same corrected body (3 actual POSTs), transcript-and-wire installed: one recovery correction occurs exactly once on both sides of the 529, transcript-and-wire installed: body EOF retry preserved one corrective instruction across six physical POSTs, transcript-and-wire installed: body EOF retry trimmed the native stall in every recovery copy, transcript-and-wire installed: three later sends omit the retired cue and share one cache-normalized native prefix hash, transcript-and-wire installed: three native Bash IDs and bounded sentinels occur exactly once, transcript-and-wire installed: byte-watchdog nonstream JSON retry followed the same checked tool steps, transcript-and-wire installed: byte-watchdog recovery kept the native stall trimmed and the quoted prompt unchanged, transcript-and-wire installed: byte-watchdog later sends omit the cue and share the cache-normalized native prefix hash, transcript-and-wire installed: byte-watchdog preserved each native tool ID and local sentinel exactly once. The matching damaged or unguarded control was rejected."
+    }
+  },
+  "capabilities": {
+    "signed-provider": {
+      "status": "research-only",
+      "reason": "No validating inference-provider positive and rejection pair. Synthetic signature checks cannot establish live-provider acceptance.",
+      "positive": [],
+      "negative": []
+    },
+    "managed-local-request-projection": {
+      "status": "unsupported",
+      "reason": "The stock managed guard withholds engine HTTP events from the local plugin. The restricted fixture counts native callbacks and provider writes under an isolated machine policy. A dependent live cut is ineligible.",
+      "positive": [
+        "transport-installed"
+      ],
+      "negative": [
+        "transport-controls"
+      ]
+    },
+    "headless-automatic-compaction": {
+      "status": "unsupported",
+      "reason": "The print host rejects between-turn automatic compaction. A loop or stall that reaches a compaction boundary stops with a recorded reason.",
+      "positive": [
+        "lifecycle-installed"
+      ],
+      "negative": [
+        "lifecycle-controls"
+      ]
+    },
+    "plain-print-guard-diagnostic": {
+      "status": "unsupported",
+      "reason": "The plain print JSON result contains the natural answer. Native verbose stream JSON, the interactive interface, and the local status command carry guard diagnostics. The independent display measurement records all three output modes.",
+      "positive": [
+        "lifecycle-installed"
+      ],
+      "negative": [
+        "lifecycle-controls"
+      ]
+    },
+    "reasoning-ramp-history-repair": {
+      "status": "unsupported",
+      "reason": "This Messages profile has no verified editable unsigned reasoning block. Signed, redacted and opaque reasoning is preserved. Cross-block ramp repair requires a provider-validated safe representation.",
+      "positive": [
+        "requests-installed"
+      ],
+      "negative": [
+        "requests-controls"
+      ]
+    },
+    "lexical-loop-interruption": {
+      "status": "research-only",
+      "reason": "The detector identifies lexical repetition in isolated streams. Installed interruption is enabled for structural visible-text signatures. The sample has no independently labelled severe positive for the lexical families.",
+      "positive": [
+        "streams-installed"
+      ],
+      "negative": [
+        "streams-controls"
+      ]
+    },
+    "provider-cache-hit-rate": {
+      "status": "research-only",
+      "reason": "The replay fixture checks content and cache-control sites. A provider cache-hit measurement requires a real provider cache ledger.",
+      "positive": [],
+      "negative": []
+    },
+    "genuine-severe-loop-recall": {
+      "status": "research-only",
+      "reason": "No independently adjudicated severe positive was available in the private sample. The calibration record gives denominators for fixture positives and genuine controls.",
+      "positive": [],
+      "negative": []
+    },
+    "partly-delivered-tool-interruption": {
+      "status": "unsupported",
+      "reason": "When a step contains tool or reasoning framing, the adapter keeps the native stream and side effects. The fixture records the results of completed, malformed and interleaved tool inputs.",
+      "positive": [
+        "streams-installed"
+      ],
+      "negative": [
+        "streams-controls"
+      ]
+    },
+    "overlapping-agent-request-projection": {
+      "status": "unsupported",
+      "reason": "An overlapping main and child step on the same model does not identify an exclusive sender. Both physical requests retain their native bodies. The agent-attribution measurement records concurrent callbacks.",
+      "positive": [
+        "transport-installed"
+      ],
+      "negative": [
+        "transport-controls"
+      ]
+    },
+    "shared-task-automatic-continuation": {
+      "status": "unsupported",
+      "reason": "A named shared list, missing actor identity or unverified list does not authorize another model request. The task selector requires verified native ownership.",
+      "positive": [
+        "worklist-installed"
+      ],
+      "negative": [
+        "worklist-controls"
+      ]
+    }
+  },
+  "host_and_package_observations": {
+    "local-status": {
+      "scope": "Local installed package in a path containing spaces",
+      "exit": 0,
+      "provider_requests": 0,
+      "result": "turn-guards: capability: state bridge answered; loop=on stall=on stop=on; pending=none; terminal=no; reason=none; engineAccess=unknown; loopHits=0 stallHits=0 continuations=0/110 compactions=0 host=0/8",
+      "source_sha256": "e7c0b0d1cb37829ca4836e57007fa4c383b019cce92288b6444c4265dbc43309"
+    },
+    "native-stream-cut": {
+      "scope": "Stock CLI capability measured with an isolated tracing hook. Installed plugin measurements are in independent-guard-comparisons.",
+      "delivered_chunks": 5,
+      "offered_chunks": 81,
+      "followup_requests": 1,
+      "recorded_content": "yielded assistant bytes",
+      "source_sha256": "ec267aaba2494dd189f05f7c3a453d7e0fbf53959375e264ec36f40d9d0300f5"
+    },
+    "native-interrupt": {
+      "scope": "interactive capability fixture during a recovery response",
+      "actual_escape_key_written": true,
+      "per_attempt_chunks": [
+        5,
+        4
+      ],
+      "peer_closed": [
+        true,
+        true
+      ],
+      "request_count_at_interrupt": 2,
+      "request_count_after_grace": 2,
+      "request_count_total": 2,
+      "native_turn_completion_reasons": [
+        "aborted"
+      ],
+      "native_reported_abort": true,
+      "pty_bytes": 4889,
+      "cleanup_exit": 0
+    },
+    "managed-http-access": {
+      "scope": "stock CLI under isolated machine policy",
+      "engine_fetch_events": 0,
+      "other_mod_events": [
+        "append",
+        "complete",
+        "start",
+        "step"
+      ],
+      "native_command_events": [
+        "SessionStart",
+        "Stop",
+        "UserPromptSubmit"
+      ],
+      "provider_requests": 2,
+      "source_sha256": "c65ef6529ce793d49078be4a4b22005a170ae734d67428817c0bc1c1d43ed875"
+    },
+    "native-stop-cap": {
+      "none": {
+        "model_requests": 1,
+        "native_stop_events": 1
+      },
+      "context": {
+        "model_requests": 9,
+        "native_stop_events": 9
+      },
+      "reason": {
+        "model_requests": 9,
+        "native_stop_events": 9
+      },
+      "both": {
+        "model_requests": 9,
+        "native_stop_events": 9
+      }
+    },
+    "manual-compaction": {
+      "scope": "human-initiated print-mode /compact on a resumed session",
+      "summary_requests_with_precompact_stdout": 2,
+      "programmatic_in_step": "host refused compaction during active turn",
+      "programmatic_turn_complete": "host refused headless programmatic compaction"
+    },
+    "interactive-compaction-normal": {
+      "scope": "Independent host capability fixture on the stock interactive CLI",
+      "events": [
+        "submit",
+        "start",
+        "complete",
+        "compact",
+        "compact-result",
+        "submit",
+        "start",
+        "complete"
+      ],
+      "compaction_canceled": false,
+      "summary_requests": 2,
+      "continuation_requests": 1,
+      "native_compaction_boundaries": 1
+    },
+    "interactive-compaction-interrupt": {
+      "scope": "Independent host capability fixture on the stock interactive CLI",
+      "events": [
+        "session-start",
+        "submit",
+        "start",
+        "complete",
+        "compact",
+        "session-stop",
+        "compact-error"
+      ],
+      "compaction_canceled": true,
+      "summary_requests": 1,
+      "continuation_requests": 0,
+      "native_compaction_boundaries": 0
+    },
+    "default-idle-valid-json": {
+      "scope": "Stock Linux CLI and isolated local Messages provider",
+      "condition": "idle",
+      "native_exit": 0,
+      "duration_seconds": 300.68,
+      "is_error": false,
+      "native_finish": "end_turn",
+      "sse_events_by_send": [
+        3,
+        0
+      ],
+      "ordinary_json_reply": true,
+      "assistant_rows": [
+        {
+          "finish": "end_turn",
+          "error": null,
+          "is_api_error": false
+        }
+      ],
+      "record_sha256": "c2d10718cf4153948d6829c9ff730c3ee6c63f94a4c4b18499aae397df8a256e",
+      "streaming_by_send": [
+        true,
+        false
+      ]
+    },
+    "default-idle-wrong-sse": {
+      "scope": "Stock Linux CLI and isolated local Messages provider",
+      "condition": "idle",
+      "native_exit": 1,
+      "duration_seconds": 300.68,
+      "is_error": true,
+      "native_finish": "stop_sequence",
+      "sse_events_by_send": [
+        3,
+        6
+      ],
+      "ordinary_json_reply": false,
+      "assistant_rows": [
+        {
+          "finish": "stop_sequence",
+          "error": "unknown",
+          "is_api_error": true
+        }
+      ],
+      "record_sha256": "b1cb9839b600fe46f5d1c316c652c144f4a15a5f5e58c40b434a4d6242563558"
+    },
+    "byte-watchdog-correlated-retry": {
+      "scope": "Stock Linux CLI and isolated local Messages provider",
+      "condition": "idle",
+      "native_exit": 0,
+      "duration_seconds": 10.74,
+      "is_error": false,
+      "native_finish": "end_turn",
+      "sse_events_by_send": [
+        3,
+        0
+      ],
+      "ordinary_json_reply": true,
+      "assistant_rows": [
+        {
+          "finish": "end_turn",
+          "error": null,
+          "is_api_error": false
+        }
+      ],
+      "record_sha256": "9dc16d93e6902157770eb2c158c3b2df42727748518d546aa2a40d95be375bf4",
+      "streaming_by_send": [
+        true,
+        false
+      ],
+      "active_steps_per_send": [
+        1,
+        1
+      ],
+      "same_model": true,
+      "same_messages": true,
+      "same_session_metadata": true
+    },
+    "byte-watchdog-wrong-sse": {
+      "scope": "Stock Linux CLI and isolated local Messages provider",
+      "condition": "idle",
+      "native_exit": 1,
+      "duration_seconds": 10.68,
+      "is_error": true,
+      "native_finish": "stop_sequence",
+      "sse_events_by_send": [
+        3,
+        6
+      ],
+      "ordinary_json_reply": false,
+      "assistant_rows": [
+        {
+          "finish": "stop_sequence",
+          "error": "unknown",
+          "is_api_error": true
+        }
+      ],
+      "record_sha256": "f1f57c750743dcccc685968c172aa92950467831649ec1dd92922cf3a7c20260",
+      "streaming_by_send": [
+        true,
+        false
+      ]
+    },
+    "missing-finish-native-retry": {
+      "scope": "Stock Linux CLI and isolated local Messages provider",
+      "condition": "no-finish",
+      "native_exit": 0,
+      "duration_seconds": 1.23,
+      "is_error": false,
+      "native_finish": "end_turn",
+      "sse_events_by_send": [
+        3,
+        6
+      ],
+      "ordinary_json_reply": false,
+      "assistant_rows": [
+        {
+          "finish": "end_turn",
+          "error": null,
+          "is_api_error": false
+        }
+      ],
+      "record_sha256": "1b9ca6452eef7cee74f41209a492a3efa58ef0600027b36ea66ab73371abd01f"
+    },
+    "independent-guard-comparisons": {
+      "stock-stall": {
+        "profile": "stock",
+        "scenario": "stall",
+        "build_sha256": null,
+        "cli_exit": 0,
+        "request_count": 1,
+        "timed_out": false,
+        "measured_active": false,
+        "measured_native": true,
+        "trace_sha256": "8422e68f95cdce3513eba436f9c62ddbff3085daa608c77a7e6199d7ff2d12b8",
+        "sends": [
+          {
+            "body_sha256": "cd79be678fcddd4d4aabd6b7f6a168c0df6f4166b06fe7a22a5890dd93ce9fb9",
+            "peer_closed": false,
+            "message_stop": true,
+            "events_delivered": 6
+          }
+        ],
+        "native_assistant_text_rows": 1
+      },
+      "stock-worklist": {
+        "profile": "stock",
+        "scenario": "worklist",
+        "build_sha256": null,
+        "cli_exit": 0,
+        "request_count": 2,
+        "timed_out": false,
+        "measured_active": false,
+        "measured_native": true,
+        "trace_sha256": "9e1af3c3852cc770338e02ce741c70ec52e6a9e00df7b34ee6b00f68d509e6ff",
+        "sends": [
+          {
+            "body_sha256": "938e8a7051e9e5a64a1e8e0539816c25190c1d2bd89f3c841601628898256108",
+            "peer_closed": false,
+            "message_stop": true,
+            "events_delivered": 6
+          },
+          {
+            "body_sha256": "793f305049123c136f501ec49031f5dd37ade2e97d581366270098d02983528c",
+            "peer_closed": false,
+            "message_stop": true,
+            "events_delivered": 6
+          }
+        ],
+        "native_assistant_text_rows": 2
+      },
+      "stock-loop": {
+        "profile": "stock",
+        "scenario": "loop",
+        "build_sha256": null,
+        "cli_exit": 0,
+        "request_count": 1,
+        "timed_out": false,
+        "measured_active": false,
+        "measured_native": true,
+        "trace_sha256": "633fa823f11f69b1d318b75d5bc2c49d61a00eefaf6b813b94b6540955028aac",
+        "sends": [
+          {
+            "body_sha256": "12fe2e11ee6ddab83220b0c10474d829cb5738665e8cab59dd8fa3b1cf499fcd",
+            "peer_closed": false,
+            "message_stop": true,
+            "events_delivered": 61
+          }
+        ],
+        "native_assistant_text_rows": 1
+      },
+      "installed-loop": {
+        "profile": "installed",
+        "scenario": "loop",
+        "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+        "cli_exit": 0,
+        "request_count": 2,
+        "timed_out": false,
+        "measured_active": true,
+        "measured_native": false,
+        "trace_sha256": "c9f006338d6cc70ab0f9ce93f0d00c573ac75357bdcaf096f981e0113c969e2b",
+        "sends": [
+          {
+            "body_sha256": "b9a1f1d7dd22909a8fb9349daad4f4563617253cb04b76e8b91b5fb6a34ac64b",
+            "peer_closed": true,
+            "message_stop": false,
+            "events_delivered": 12
+          },
+          {
+            "body_sha256": "c969d60318dfb65ae9945726deb07541fb70106d426d4e78dbb74649782a9517",
+            "peer_closed": false,
+            "message_stop": true,
+            "events_delivered": 6
+          }
+        ],
+        "native_assistant_text_rows": 2
+      },
+      "installed-stall": {
+        "profile": "installed",
+        "scenario": "stall",
+        "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+        "cli_exit": 0,
+        "request_count": 2,
+        "timed_out": false,
+        "measured_active": true,
+        "measured_native": false,
+        "trace_sha256": "ec5478d746c253b65cc06487230ed0894545f7dd87d4612e0a84394e176d6aa3",
+        "sends": [
+          {
+            "body_sha256": "7a6fb8edc8beed2808bbddc40a9ab8e38716fb4d2f51ad082850108d8fb67905",
+            "peer_closed": false,
+            "message_stop": true,
+            "events_delivered": 6
+          },
+          {
+            "body_sha256": "f9ab6a197dd666d6cc71f44e6b0528ed2801fe60f5901d673739f81c25f7dc58",
+            "peer_closed": false,
+            "message_stop": true,
+            "events_delivered": 6
+          }
+        ],
+        "native_assistant_text_rows": 2
+      },
+      "installed-worklist": {
+        "profile": "installed",
+        "scenario": "worklist",
+        "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+        "cli_exit": 0,
+        "request_count": 4,
+        "timed_out": false,
+        "measured_active": true,
+        "measured_native": false,
+        "trace_sha256": "4eed7eb77fd39b1f099597a75a07133a3bccd11bf71afc5ffbe9d83d29f5b073",
+        "sends": [
+          {
+            "body_sha256": "21f6041101fa45e3cadd89d6900754439c8b5c8458460ba9c6f6c8a01546219c",
+            "peer_closed": false,
+            "message_stop": true,
+            "events_delivered": 6
+          },
+          {
+            "body_sha256": "5f7908131b23ce966a8e46f46bc782a6089e3c7f853cf14a50dca0a519f8dc47",
+            "peer_closed": false,
+            "message_stop": true,
+            "events_delivered": 6
+          },
+          {
+            "body_sha256": "05feb52dace7f45b3f871363ca30f14818bf736b28ce5ba56e5f309182a70034",
+            "peer_closed": false,
+            "message_stop": true,
+            "events_delivered": 6
+          },
+          {
+            "body_sha256": "2ac8d6601d139554e0de9b7f5f6c1f921db026a6ce84513fe80d8864d86d6cea",
+            "peer_closed": false,
+            "message_stop": true,
+            "events_delivered": 6
+          }
+        ],
+        "native_assistant_text_rows": 4
+      },
+      "stock-eof": {
+        "profile": "stock",
+        "retry": "eof",
+        "build_sha256": null,
+        "physical_sends": 1,
+        "checks": {
+          "clean_exit": true,
+          "native_stall_retained": true,
+          "native_last_response": false,
+          "physical_sends": false,
+          "transport_shape": false,
+          "same_correction_on_retry": false,
+          "three_following_sends_have_no_cue": false,
+          "native_prefix_trim_on_each_send": false,
+          "genuine_user_quote_untouched": true,
+          "native_tool_effects": false,
+          "stable_prefix": false
+        },
+        "measured_active": false,
+        "measured_native": true,
+        "native_feedback_items": 0,
+        "cue_occurrences": [
+          []
+        ],
+        "three_following_prefix_sha256": [],
+        "trace_sha256": "c3ceb0bd0fb24045e9fde224303bd868e5641e9e0d5de383fc1f0f2d279dd545"
+      },
+      "stock-watchdog": {
+        "profile": "stock",
+        "retry": "watchdog",
+        "build_sha256": null,
+        "physical_sends": 1,
+        "checks": {
+          "clean_exit": true,
+          "native_stall_retained": true,
+          "native_last_response": false,
+          "physical_sends": false,
+          "transport_shape": false,
+          "same_correction_on_retry": false,
+          "three_following_sends_have_no_cue": false,
+          "native_prefix_trim_on_each_send": false,
+          "genuine_user_quote_untouched": true,
+          "native_tool_effects": false,
+          "stable_prefix": false
+        },
+        "measured_active": false,
+        "measured_native": true,
+        "native_feedback_items": 0,
+        "cue_occurrences": [
+          []
+        ],
+        "three_following_prefix_sha256": [],
+        "trace_sha256": "41215631305c65d271cf852bf3e7c1da88f975158222328eecf5594c03180ee8"
+      },
+      "installed-eof": {
+        "profile": "installed",
+        "retry": "eof",
+        "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+        "physical_sends": 6,
+        "checks": {
+          "clean_exit": true,
+          "native_stall_retained": true,
+          "native_last_response": true,
+          "physical_sends": true,
+          "transport_shape": true,
+          "same_correction_on_retry": true,
+          "three_following_sends_have_no_cue": true,
+          "native_prefix_trim_on_each_send": true,
+          "genuine_user_quote_untouched": true,
+          "native_tool_effects": true,
+          "stable_prefix": true
+        },
+        "measured_active": true,
+        "measured_native": false,
+        "native_feedback_items": 1,
+        "cue_occurrences": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "three_following_prefix_sha256": [
+          "df0209dd0d804261e802158d0d18e64884b6bb729bd7868921da06c997b1ee1b",
+          "df0209dd0d804261e802158d0d18e64884b6bb729bd7868921da06c997b1ee1b",
+          "df0209dd0d804261e802158d0d18e64884b6bb729bd7868921da06c997b1ee1b"
+        ],
+        "trace_sha256": "1dd2b9c2fc0966f7f3e8827caa12feddd7dbbfda5d3e0b9675e72ab64753787c"
+      },
+      "installed-watchdog": {
+        "profile": "installed",
+        "retry": "watchdog",
+        "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+        "physical_sends": 6,
+        "checks": {
+          "clean_exit": true,
+          "native_stall_retained": true,
+          "native_last_response": true,
+          "physical_sends": true,
+          "transport_shape": true,
+          "same_correction_on_retry": true,
+          "three_following_sends_have_no_cue": true,
+          "native_prefix_trim_on_each_send": true,
+          "genuine_user_quote_untouched": true,
+          "native_tool_effects": true,
+          "stable_prefix": true
+        },
+        "measured_active": true,
+        "measured_native": false,
+        "native_feedback_items": 1,
+        "cue_occurrences": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "three_following_prefix_sha256": [
+          "19be06e033e91e00c20fde2ed1e503b111d042559332c30dbd964d852d56032e",
+          "19be06e033e91e00c20fde2ed1e503b111d042559332c30dbd964d852d56032e",
+          "19be06e033e91e00c20fde2ed1e503b111d042559332c30dbd964d852d56032e"
+        ],
+        "trace_sha256": "7d04b64f57c070a161baf6ff34470c9a174433c03c930ece29b4c26cb296828d"
+      },
+      "stock-concurrent-sessions": {
+        "profile": "stock",
+        "build_sha256": null,
+        "cli_exit": [
+          0,
+          0
+        ],
+        "measured_active": false,
+        "measured_native": true,
+        "both_in_provider_together": true,
+        "toggled_without_inference": false,
+        "physical_requests_after_barrier": [
+          1,
+          1
+        ],
+        "native_original_stalls_by_session": [
+          1,
+          1
+        ],
+        "each_replied_in_its_own_session": true
+      },
+      "installed-concurrent-sessions": {
+        "profile": "installed",
+        "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+        "cli_exit": [
+          0,
+          0
+        ],
+        "measured_active": true,
+        "measured_native": false,
+        "both_in_provider_together": true,
+        "toggled_without_inference": true,
+        "physical_requests_after_barrier": [
+          2,
+          1
+        ],
+        "native_original_stalls_by_session": [
+          1,
+          1
+        ],
+        "each_replied_in_its_own_session": true
+      }
+    },
+    "native-529-retry-budget": {
+      "scope": "Stock isolated process with a loopback provider",
+      "profiles": [
+        {
+          "effective_limit": 0,
+          "exit": 1,
+          "error_count": 0,
+          "status": [
+            529
+          ],
+          "body_hashes": [
+            "7c0d819df13d529982be4a41956aad3b4fc1d7ee3a8eb49bdeda4e939457d55c"
+          ],
+          "native_finish": "stop_sequence",
+          "is_error": true
+        },
+        {
+          "effective_limit": 2,
+          "exit": 0,
+          "error_count": 0,
+          "status": [
+            529,
+            200
+          ],
+          "body_hashes": [
+            "90a5f1c32a67a43ca89cecea342a8b8e997b7e8c6a4360c3fba282572cbb962e",
+            "90a5f1c32a67a43ca89cecea342a8b8e997b7e8c6a4360c3fba282572cbb962e"
+          ],
+          "native_finish": "end_turn",
+          "is_error": false
+        }
+      ],
+      "record_sha256": "44aed4bc9fd366fbb4834f1ecf4743072ff812deacccd6d974cbbf7ddb50a9bc"
+    },
+    "display-only-diagnostic": {
+      "interactive": {
+        "mode": "interactive",
+        "exit": 0,
+        "timed_out": false,
+        "requests": 1,
+        "marker_on_wire": false,
+        "in_cli_stdout": true,
+        "in_cli_stderr": false,
+        "cli_event_types": [],
+        "native_records": [
+          "system"
+        ],
+        "reported_text": null
+      },
+      "json": {
+        "mode": "json",
+        "exit": 0,
+        "timed_out": false,
+        "requests": 1,
+        "marker_on_wire": false,
+        "in_cli_stdout": false,
+        "in_cli_stderr": false,
+        "cli_event_types": [],
+        "native_records": [],
+        "reported_text": null
+      },
+      "stream-json": {
+        "mode": "stream-json",
+        "exit": 0,
+        "timed_out": false,
+        "requests": 1,
+        "marker_on_wire": false,
+        "in_cli_stdout": true,
+        "in_cli_stderr": false,
+        "cli_event_types": [
+          [
+            "system",
+            "ui_log"
+          ]
+        ],
+        "native_records": [],
+        "reported_text": null
+      }
+    },
+    "malformed-and-complete-native-tools": {
+      "scope": "Raw interleaved calls on the stock CLI",
+      "requests": 2,
+      "exit": 0,
+      "successful_effects": 1,
+      "errored_results": 2,
+      "successful_results": 1,
+      "record_sha256": "1c71472067375130c5a6d3783b18b2a5996651ed5750b01188fd578a4e5af73e"
+    },
+    "compaction-request-framing": {
+      "scope": "Captured stock main compaction using a tracing fixture",
+      "sends": [
+        {
+          "active_compaction": 0,
+          "wire_roles": [
+            "user"
+          ],
+          "api_roles": [
+            "user"
+          ],
+          "identical_prefix_rows": 1,
+          "owned_wire_positions": [],
+          "wire_prefix_blocks_last": [
+            "text",
+            "text",
+            "text",
+            "text",
+            "text",
+            "text"
+          ]
+        },
+        {
+          "active_compaction": 0,
+          "wire_roles": [
+            "user",
+            "assistant",
+            "user"
+          ],
+          "api_roles": [
+            "user",
+            "assistant",
+            "user"
+          ],
+          "identical_prefix_rows": 3,
+          "owned_wire_positions": [
+            [
+              2,
+              0
+            ]
+          ],
+          "wire_prefix_blocks_last": [
+            "text"
+          ]
+        },
+        {
+          "active_compaction": 1,
+          "wire_roles": [
+            "user",
+            "assistant",
+            "user"
+          ],
+          "api_roles": [
+            "user",
+            "assistant",
+            "user",
+            "assistant"
+          ],
+          "identical_prefix_rows": 2,
+          "owned_wire_positions": [
+            [
+              2,
+              0
+            ]
+          ],
+          "wire_prefix_blocks_last": [
+            "text",
+            "text"
+          ]
+        },
+        {
+          "active_compaction": 1,
+          "wire_roles": [
+            "user",
+            "assistant",
+            "user"
+          ],
+          "api_roles": [
+            "user",
+            "assistant",
+            "user",
+            "assistant"
+          ],
+          "identical_prefix_rows": 2,
+          "owned_wire_positions": [
+            [
+              2,
+              0
+            ]
+          ],
+          "wire_prefix_blocks_last": [
+            "text",
+            "text"
+          ]
+        },
+        {
+          "active_compaction": 0,
+          "wire_roles": [
+            "user",
+            "assistant",
+            "user"
+          ],
+          "api_roles": [
+            "user",
+            "assistant",
+            "user"
+          ],
+          "identical_prefix_rows": 3,
+          "owned_wire_positions": [],
+          "wire_prefix_blocks_last": [
+            "text",
+            "text",
+            "text",
+            "text"
+          ]
+        }
+      ],
+      "record_sha256": "58ab5ae5e6eff519e4680ab7cd96ce124a58dd28e2a4bff3c5759da4a985b48d"
+    },
+    "native-row-correlation": {
+      "scope": "Stock plugin with exact tagged classic Stop, main session.append and ranged message reads",
+      "physical_sends": 3,
+      "native_api_matches_wire_all_sends": true,
+      "stored_cue_visible_in_ranged_display_rows": false,
+      "qualified_raw_cue_pair": "Matching native toolUseID on exact registered hook_success and hook_additional_context with the append UUID",
+      "record_sha256": "07b4fd3ff606d112643389085d34e451860f2e36a74e154d7b7a432cadbb56cf"
+    },
+    "classic-stop-text-view": {
+      "scope": "Stock CLI with an independent command hook and four purpose-written visible text responses",
+      "samples": [
+        {
+          "raw_length": 10,
+          "rendered_length": 6,
+          "expected_view": true
+        },
+        {
+          "raw_length": 11,
+          "rendered_length": 6,
+          "expected_view": true
+        },
+        {
+          "raw_length": 8,
+          "rendered_length": 8,
+          "expected_view": true
+        },
+        {
+          "raw_length": 15,
+          "rendered_length": 15,
+          "expected_view": true
+        }
+      ],
+      "conditions": [
+        "ASCII spaces at either end",
+        "BOM, nonbreaking space, tab and newline at the edges",
+        "file-separator control at both edges",
+        "interior spaces"
+      ],
+      "record_sha256": "467068318e20d7694ce72996a4840fcb09d9e10583302fb38faa4e4012ebb9b8"
+    },
+    "native-agent-attribution-implicit-background": {
+      "scope": "Independent same-model main and Agent tool requests under stock print mode",
+      "native_exit": 0,
+      "physical_requests": 4,
+      "simultaneous_actors_per_send": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "background": true,
+      "distinct_agents": 2,
+      "record_sha256": "91cbb7187cf510b04a1fd6fe6aa51e2986dd5c3ba53379ee206346a10727694e"
+    },
+    "native-agent-attribution-explicit-background": {
+      "scope": "Independent same-model main and Agent tool requests under stock print mode",
+      "native_exit": 0,
+      "physical_requests": 4,
+      "simultaneous_actors_per_send": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "background": true,
+      "distinct_agents": 2,
+      "record_sha256": "400baf3b3a9f8962fce12774eedcd800c70dbb1eda7f5465539a7cd37627065f"
+    },
+    "stream-module-host": {
+      "scope": "Stock CLI with candidate module and isolated fixture registration",
+      "measurements": {
+        "scope": "Independent fixture ports with actual candidate stream adapter, stock CLI and loopback",
+        "src_sha256": "1066dffc8b32b47326d4e4076dd2ab691aa0d6e144fca73ffc39ae65108bfc3f",
+        "exit": 0,
+        "timeout": false,
+        "requests": 2,
+        "sends": [
+          {
+            "peer_closed": true,
+            "terminal": false,
+            "events": 7
+          },
+          {
+            "peer_closed": false,
+            "terminal": true,
+            "events": 6
+          }
+        ],
+        "copies_retained": 4,
+        "valid_last": true
+      },
+      "record_sha256": "0e932993685e5801e017e78c495eb2b6a34d8a0a635ae81b2520197da446aa41"
+    },
+    "request-module-host": {
+      "scope": "Stock CLI with candidate module and isolated fixture registration",
+      "measurements": {
+        "src_sha256": "8b336f0fb8a4c9117d96f00e0b23ce8bfff7dba21c5eb1c81b6c42c63db67463",
+        "exit": 0,
+        "requests": 1,
+        "hook_observations": [
+          {
+            "hit": true,
+            "ok": true,
+            "err": "",
+            "anchor_usable": true,
+            "has_crypto": "object",
+            "has_encoder": "function",
+            "model_matches": true,
+            "model_type": "string",
+            "session_matches": true,
+            "active": 1,
+            "source_known": true,
+            "url_global": "function",
+            "content_type_json": true,
+            "size": 1
+          }
+        ]
+      },
+      "record_sha256": "15327bb4e3a6ae79722661420c37bdb4cabed990979b6354941adc26ccd297af"
+    },
+    "installed-default-idle": {
+      "scope": "Installed plugin on the stock CLI with its default byte-idle timeout",
+      "native_exit": 0,
+      "native_finish": "end_turn",
+      "duration_seconds": 301.06,
+      "streaming_by_send": [
+        true,
+        false
+      ],
+      "peer_closed_first": true,
+      "ordinary_json_reply": true,
+      "same_messages": true,
+      "record_sha256": "0f29bf7781013de0ebeaf0219b39e0efe50c598ff7a3280b8c57153ac30cc7c2",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f"
+    },
+    "native-tool-row-grouping": {
+      "scope": "Stock host display and Messages serializer during three native tool calls followed by a model text block",
+      "native_tool_rows": 3,
+      "tool_blocks_in_first_assistant_envelope": 3,
+      "physical_sends": 3,
+      "record_sha256": "2ded38047fc7a7128c470bfe360536c5d298319e0e49b3b85ca8d701d1f9fb48"
+    },
+    "native-fork-first-request-flush": {
+      "scope": "Read-only observer while the released engine first sent inherited history",
+      "in_memory_assistant_rows": 1,
+      "initial_child_rows": 2,
+      "first_observed_parent_rows_after_ms": 21,
+      "record_sha256": "297aed19c6f005671d7443202b2270b0ffc5f5ac71575ba2115f3147c3bf761a"
+    },
+    "native-compaction-prompt-origin": {
+      "scope": "Origin as observed by the plugin and the released host before classic prompt dispatch",
+      "origin_kinds": [
+        "composer",
+        "plugin"
+      ],
+      "distinct_prompt_ids": 2,
+      "plugin_origin_matches_caller": true,
+      "record_sha256": "0994692af05ea8f79c7f3ff25dfa8b8d10c7a7f0e05d2ad09343364b4cb2ba6d"
+    },
+    "disabled-guard-native-comparison": {
+      "stall": {
+        "native": {
+          "guard": "stall",
+          "profile": "native",
+          "build_sha256": null,
+          "command_model_requests": 0,
+          "physical_requests": 1,
+          "terminal": "end_turn",
+          "stored_assistant_sha256": [
+            "0364cf965c069049a42be4129d7d14ef8cf95c9ce9c119a1bf8d0eaff97590d8"
+          ],
+          "raw_complete": true,
+          "sentinels": [],
+          "tool_results": [],
+          "native_stop_feedbacks": 0,
+          "guard_notices": 0,
+          "peer_closed": [
+            false
+          ],
+          "terminal_events": [
+            true
+          ],
+          "record_sha256": "b9bc9f8e391b917d69292f5889433f98b0eb3339d3d41efbd97c2e2f90d555c2"
+        },
+        "disabled": {
+          "guard": "stall",
+          "profile": "disabled",
+          "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+          "command_model_requests": 0,
+          "physical_requests": 1,
+          "terminal": "end_turn",
+          "stored_assistant_sha256": [
+            "0364cf965c069049a42be4129d7d14ef8cf95c9ce9c119a1bf8d0eaff97590d8"
+          ],
+          "raw_complete": true,
+          "sentinels": [],
+          "tool_results": [],
+          "native_stop_feedbacks": 0,
+          "guard_notices": 0,
+          "peer_closed": [
+            false
+          ],
+          "terminal_events": [
+            true
+          ],
+          "record_sha256": "35535c9239da2b83650f63710551f739ed95460bcd663511982cd8844e66a0ad"
+        },
+        "matches_native": true
+      },
+      "stop": {
+        "native": {
+          "guard": "stop",
+          "profile": "native",
+          "build_sha256": null,
+          "command_model_requests": 0,
+          "physical_requests": 2,
+          "terminal": "end_turn",
+          "stored_assistant_sha256": [
+            "bce175f369dfb25b57c80c3cf35844003ab1593babe6f6d334f4e90a3cd1a6a0"
+          ],
+          "raw_complete": true,
+          "sentinels": [
+            "toolu_sample_create"
+          ],
+          "tool_results": [
+            "toolu_sample_create"
+          ],
+          "native_stop_feedbacks": 0,
+          "guard_notices": 0,
+          "peer_closed": [
+            false,
+            false
+          ],
+          "terminal_events": [
+            true,
+            true
+          ],
+          "record_sha256": "36244916dfa436c4940efb4237002e53f6aeef2a8175763dfb524e0af028a313"
+        },
+        "disabled": {
+          "guard": "stop",
+          "profile": "disabled",
+          "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+          "command_model_requests": 0,
+          "physical_requests": 2,
+          "terminal": "end_turn",
+          "stored_assistant_sha256": [
+            "bce175f369dfb25b57c80c3cf35844003ab1593babe6f6d334f4e90a3cd1a6a0"
+          ],
+          "raw_complete": true,
+          "sentinels": [
+            "toolu_sample_create"
+          ],
+          "tool_results": [
+            "toolu_sample_create"
+          ],
+          "native_stop_feedbacks": 0,
+          "guard_notices": 0,
+          "peer_closed": [
+            false,
+            false
+          ],
+          "terminal_events": [
+            true,
+            true
+          ],
+          "record_sha256": "4bd0d450b6bab21ae490fa7eaf4fadbb02b97b80319e5c769e8209848951d935"
+        },
+        "matches_native": true
+      },
+      "loop": {
+        "native": {
+          "guard": "loop",
+          "profile": "native",
+          "build_sha256": null,
+          "command_model_requests": 0,
+          "physical_requests": 1,
+          "terminal": "end_turn",
+          "stored_assistant_sha256": [
+            "b559f82c30f74e23c9c57800f290a80f446d7c381d05edad725354acd378b5a4"
+          ],
+          "raw_complete": true,
+          "sentinels": [],
+          "tool_results": [],
+          "native_stop_feedbacks": 0,
+          "guard_notices": 0,
+          "peer_closed": [
+            false
+          ],
+          "terminal_events": [
+            true
+          ],
+          "record_sha256": "335023b545cb1b15e2cecf7a6fba52cc655179282343308ab789acdd384e9e95"
+        },
+        "disabled": {
+          "guard": "loop",
+          "profile": "disabled",
+          "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+          "command_model_requests": 0,
+          "physical_requests": 1,
+          "terminal": "end_turn",
+          "stored_assistant_sha256": [
+            "b559f82c30f74e23c9c57800f290a80f446d7c381d05edad725354acd378b5a4"
+          ],
+          "raw_complete": true,
+          "sentinels": [],
+          "tool_results": [],
+          "native_stop_feedbacks": 0,
+          "guard_notices": 0,
+          "peer_closed": [
+            false
+          ],
+          "terminal_events": [
+            true
+          ],
+          "record_sha256": "c84c72d701d586a7a624234d339fe942960a54d60e1642c3218a06bdff87a42f"
+        },
+        "matches_native": true
+      }
+    },
+    "native-request-module-wire": {
+      "scope": "Candidate request adapter with independently established fixed native assistant and Stop attachment coordinates",
+      "measurements": {
+        "native_cut_row_intact": true,
+        "native_cue_proven": true,
+        "cue_copies": [
+          0,
+          1,
+          0
+        ],
+        "projected_on_sends": [
+          true,
+          true
+        ],
+        "native_tool_pair_preserved": true,
+        "src_sha256": "8b336f0fb8a4c9117d96f00e0b23ce8bfff7dba21c5eb1c81b6c42c63db67463"
+      },
+      "record_sha256": "b01fef3e3d3705096f8a19330e73fd2ff7f23a5579647426990cd016992786f8"
+    },
+    "interactive-stock-stream-adapter": {
+      "scope": "Isolated stock interactive CLI and the shipped stream adapter",
+      "exit": 0,
+      "physical_sends": 2,
+      "socket_closed": true,
+      "first_terminal": false,
+      "delivered_repetitions": 4,
+      "native_repetitions": 4,
+      "final_recorded": true,
+      "planned_repetitions": 100,
+      "source_sha256": "1066dffc8b32b47326d4e4076dd2ab691aa0d6e144fca73ffc39ae65108bfc3f",
+      "record_sha256": "27447e805526fdcc39b612ebfa7b9a99d9f5784e7ee40aedd8241b4efdf90fd2"
+    },
+    "inherited-native-rows": {
+      "scope": "Stock Claude Code parent and fork with a real classic Stop correction",
+      "native_exits": [
+        0,
+        0
+      ],
+      "sends": 3,
+      "rows": [
+        {
+          "parent_row": 2,
+          "kind": "user",
+          "name": null,
+          "uuid_in_child": true,
+          "identical_content": true,
+          "identical_parent_pointer": true,
+          "requestSessionId_is_parent": false,
+          "child_native_session": true,
+          "same_tool_use": false
+        },
+        {
+          "parent_row": 13,
+          "kind": "assistant",
+          "name": null,
+          "uuid_in_child": true,
+          "identical_content": true,
+          "identical_parent_pointer": true,
+          "requestSessionId_is_parent": true,
+          "child_native_session": true,
+          "same_tool_use": false
+        },
+        {
+          "parent_row": 17,
+          "kind": "attachment",
+          "name": "hook_success",
+          "uuid_in_child": true,
+          "identical_content": true,
+          "identical_parent_pointer": true,
+          "requestSessionId_is_parent": false,
+          "child_native_session": true,
+          "same_tool_use": true
+        },
+        {
+          "parent_row": 18,
+          "kind": "attachment",
+          "name": "hook_additional_context",
+          "uuid_in_child": true,
+          "identical_content": true,
+          "identical_parent_pointer": true,
+          "requestSessionId_is_parent": false,
+          "child_native_session": true,
+          "same_tool_use": true
+        },
+        {
+          "parent_row": 22,
+          "kind": "assistant",
+          "name": null,
+          "uuid_in_child": true,
+          "identical_content": true,
+          "identical_parent_pointer": true,
+          "requestSessionId_is_parent": true,
+          "child_native_session": true,
+          "same_tool_use": false
+        }
+      ],
+      "record_sha256": "fcdeaf30962cb269e7caf6af0bc9339f35292ce6a44762197b0fe17d4d5d6322"
+    },
+    "cut-callback-order": {
+      "scope": "Committed early cut on the actual stream adapter under an isolated stock fixture registration",
+      "events": [
+        {
+          "kind": "enter",
+          "door": null,
+          "active_steps": 1
+        },
+        {
+          "kind": "reserve",
+          "door": null,
+          "active_steps": 1
+        },
+        {
+          "kind": "append",
+          "door": "response",
+          "active_steps": 1
+        },
+        {
+          "kind": "leave",
+          "door": null,
+          "active_steps": 1
+        },
+        {
+          "kind": "append",
+          "door": "hook-context",
+          "active_steps": 0
+        },
+        {
+          "kind": "enter",
+          "door": null,
+          "active_steps": 1
+        },
+        {
+          "kind": "append",
+          "door": "response",
+          "active_steps": 1
+        },
+        {
+          "kind": "leave",
+          "door": null,
+          "active_steps": 1
+        }
+      ],
+      "copies_retained": 4,
+      "requests": 2,
+      "record_sha256": "8eb8df7bd77a26c4cff04ce52febb973def8af0fd7da8984f82f5429c99b18ac"
+    },
+    "one-enabled-guard": {
+      "loop": {
+        "guard": "loop",
+        "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+        "model_calls_for_two_toggles": 0,
+        "physical_sends": 2,
+        "closed": [
+          true,
+          false
+        ],
+        "native_successful_tools": 0,
+        "owned_cues": 1,
+        "checks": {
+          "clean_exit": true,
+          "physical_sends": true,
+          "native_successful_tools": true,
+          "socket": true,
+          "one_actual_cue": true,
+          "wire_projected": true
+        },
+        "wire_sha256": "71c671139162871a8470c44010f1e015dbd773ad71d92554caf5cd3ead2ef220",
+        "record_sha256": "333147b8826f932666307312d0f9e4db4dcc24cdb2c66cb4f1fa8565259fc85b"
+      },
+      "stall": {
+        "guard": "stall",
+        "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+        "model_calls_for_two_toggles": 0,
+        "physical_sends": 2,
+        "closed": [
+          false,
+          false
+        ],
+        "native_successful_tools": 0,
+        "owned_cues": 1,
+        "checks": {
+          "clean_exit": true,
+          "physical_sends": true,
+          "native_successful_tools": true,
+          "socket": true,
+          "one_actual_cue": true,
+          "wire_projected": true
+        },
+        "wire_sha256": "dd0c4e419f298a4dda8ed57fc7e847d87848a63dc246d0e5008b45c4f1c058b9",
+        "record_sha256": "e6c8bc8f090779027c108702b548943a4ad2ab33e6752c266e93ae5a25059d1e"
+      },
+      "stop": {
+        "guard": "stop",
+        "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+        "model_calls_for_two_toggles": 0,
+        "physical_sends": 4,
+        "closed": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "native_successful_tools": 2,
+        "owned_cues": 1,
+        "checks": {
+          "clean_exit": true,
+          "physical_sends": true,
+          "native_successful_tools": true,
+          "socket": true,
+          "one_actual_cue": true,
+          "wire_projected": true
+        },
+        "wire_sha256": "11ec3cbfd6e8174c386f14e372379b21839b096a0b964156c34d003ec41b3b09",
+        "record_sha256": "757d0f5b8e712b1d31aa55a47bcbda1ee571bcd11799ac807e90b02108dbe93a"
+      }
+    },
+    "resume-and-fork-wire": {
+      "resume-and-fork-wire": {
+        "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+        "per_stage_sends": [
+          2,
+          1,
+          1
+        ],
+        "cue_count_on_wire": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "replacement_count": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "raw_on_wire": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "checks": {
+          "clean_native_exits": true,
+          "stock_fork": true,
+          "one_corrective_step": true,
+          "source_cue": true,
+          "one_logical_steer": true,
+          "persistent_selective_trim": true,
+          "native_original": true
+        },
+        "provenance_sha256": "1c77bec7b7532b31aa87714e0f37525aeee9c8fff0a540a54e0ea35927dc04e9",
+        "record_sha256": "260d20ccb036b7eda6c715c3d042429d9e590119678bc4d4eae5607d94091550"
+      }
+    },
+    "terminal-cause-after-restart": {
+      "terminal-cause-after-restart": {
+        "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+        "model_calls_before_restart": 3,
+        "model_calls_for_status_and_toggle": 0,
+        "model_calls_for_fresh_user": 1,
+        "two_status_responses": [
+          "turn-guards: capability: state bridge answered; loop=on stall=on stop=on; pending=none; terminal=yes; reason=compaction-unavailable:stall; engineAccess=observed; loopHits=0 stallHits=3 continuations=2/110 compactions=0 host=2/8",
+          "turn-guards: capability: state bridge answered; loop=off stall=on stop=on; pending=none; terminal=yes; reason=compaction-unavailable:stall; engineAccess=observed; loopHits=0 stallHits=3 continuations=2/110 compactions=0 host=2/8"
+        ],
+        "fresh_status": "turn-guards: capability: state bridge answered; loop=off stall=on stop=on; pending=none; terminal=no; reason=none; engineAccess=observed; loopHits=0 stallHits=0 continuations=0/110 compactions=0 host=0/8",
+        "checks": {
+          "all_native_exits": true,
+          "three_strikes": true,
+          "no_inference_for_any_control": true,
+          "persistent_specific_cause": true,
+          "genuine_prompt_starts_new_turn": true,
+          "no_raw_model_text": true
+        },
+        "record_sha256": "43aee6f184e9a58ca7a03e16b5e47f1ccfd5e2dbbdf0eed985fbded8a1d5f025"
+      }
+    },
+    "upstream-cut-with-remaining-output": {
+      "upstream-cut-with-remaining-output": {
+        "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+        "planned_repetitions": 220,
+        "delivered_repetitions": 7,
+        "stored_repetitions": 4,
+        "time_to_recovery": 0.772,
+        "physical_sends": 2,
+        "checks": {
+          "native_exit": true,
+          "exactly_one_correction": true,
+          "actual_socket_close": true,
+          "provider_still_had_output": true,
+          "retain_observed_response": true,
+          "project_only_the_prefix": true
+        },
+        "trace_sha256": "43c6c543a06c4e71d9b6e22b29370c08710474d69d91f42e3e78a95568aaf260",
+        "record_sha256": "60527d5be9ab576e926bfb41d9c0bac8bc225f7ec0db08996e13fa818d4d1f07"
+      }
+    },
+    "stock-nine-strikes": {
+      "exit": 0,
+      "timeout": false,
+      "kinds": [
+        "loop",
+        "loop",
+        "loop",
+        "summary",
+        "summary",
+        "loop",
+        "loop",
+        "loop",
+        "summary",
+        "summary",
+        "loop",
+        "loop",
+        "loop"
+      ],
+      "overrun": [],
+      "physicalSends": 13,
+      "monitorErrors": [],
+      "cutIndices": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12
+      ],
+      "nativeBoundaries": 2,
+      "nativeContinuations": 2,
+      "loopHits": 9,
+      "compactions": 2,
+      "terminal": true,
+      "reason": "host-cap:stop",
+      "configured_host_cap": 8,
+      "scope": "Installed package on the stock Linux CLI with an isolated loopback Messages provider",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command_log_sha256": "1d97a6538db5275f958f263b0a919d5ef794b1b59bc6633c217c3bdb3a503002",
+      "record_sha256": "c70c4c6918a9149f4184401c3c59269dea581927881f78a0fee1d5f83b065d1a"
+    },
+    "stock-nine-strikes-raised-cap": {
+      "exit": 0,
+      "timeout": false,
+      "kinds": [
+        "loop",
+        "loop",
+        "loop",
+        "summary",
+        "summary",
+        "loop",
+        "loop",
+        "loop",
+        "summary",
+        "summary",
+        "loop",
+        "loop",
+        "loop"
+      ],
+      "overrun": [],
+      "physicalSends": 13,
+      "monitorErrors": [],
+      "cutIndices": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12
+      ],
+      "nativeBoundaries": 2,
+      "nativeContinuations": 2,
+      "loopHits": 9,
+      "compactions": 2,
+      "terminal": true,
+      "reason": "strike-limit:loop",
+      "configured_host_cap": 64,
+      "scope": "Installed package on the stock Linux CLI with an isolated loopback Messages provider",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command_log_sha256": "8ec7dcc7c6eed93b052bc0f182875634d2aa365cd2f36d61501ff7be05e70e18",
+      "record_sha256": "3e3d4d2271bc43f19305b2124bfb708f116bdcf8c98e99475c2e1166d73c9f9f"
+    },
+    "first-fork-model-turn": {
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "profiles": [
+        {
+          "enabled": false,
+          "physical_sends": 1,
+          "first_peer_closed": false,
+          "first_terminal": true,
+          "native_copies": 40,
+          "final_terminal": true,
+          "local_state": {
+            "loop": false,
+            "stall": true,
+            "stop": true
+          },
+          "command_sends": 0
+        },
+        {
+          "enabled": true,
+          "physical_sends": 2,
+          "first_peer_closed": true,
+          "first_terminal": false,
+          "native_copies": 4,
+          "final_terminal": true,
+          "local_state": {
+            "loop": true,
+            "stall": true,
+            "stop": true
+          },
+          "command_sends": 0
+        }
+      ],
+      "scope": "Installed package on the stock Linux CLI with an isolated loopback Messages provider",
+      "command_log_sha256": "726080d1f1053fe7ae927d48b4835aeb03ef4a1b85764b37903fb78c012a649d",
+      "record_sha256": "79e0c4d6ed5ec2c2fbda395a12fe1458568850ead45d832b88d9a0cdbf0d2a27"
+    },
+    "fork-child-explicit-override": {
+      "childBefore": {
+        "loop": false,
+        "stall": true,
+        "stop": true
+      },
+      "childAfter": [
+        {
+          "loop": true,
+          "stall": true,
+          "stop": true
+        },
+        {
+          "loop": true,
+          "stall": true,
+          "stop": true
+        }
+      ],
+      "parentAfter": {
+        "loop": false,
+        "stall": true,
+        "stop": true
+      },
+      "modelSends": 2,
+      "scope": "Installed package on the stock Linux CLI with an isolated loopback Messages provider",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command_log_sha256": "d693857a41e0028c313e50eb787f017ead4f74c3a52798ccd1e55991f32f36df",
+      "record_sha256": "9d158f935ac8ea89a70717e03d7079deaedce276c06733db326e624b5b6365e4"
+    },
+    "serial-compaction-cue-counts": {
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "native_stop_attachments": 2,
+      "wire_counts_by_request": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "physical_sends": 6,
+      "scope": "Installed package on the stock Linux CLI with an isolated loopback Messages provider",
+      "command_log_sha256": "dd60aa8432b381e566d3b82695af4016ac07215e637188ed1d08188874404a20",
+      "record_sha256": "8c57ddc0c4402bbe2af27985f370e9a42e9d8ddd5ddf661d19de96564cc38e27"
+    },
+    "selected-task-on-wire": {
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "physical_requests": 7,
+      "successful_native_tools": 5,
+      "native_feedback_count": 1,
+      "names_in_progress": true,
+      "names_lower_priority": false,
+      "wire_cues": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "scope": "Installed package on the stock Linux CLI with an isolated loopback Messages provider",
+      "command_log_sha256": "e7503902486917ddfd2052608f29b6c409da54404d00161e2bd5e16293b10c9c",
+      "record_sha256": "c443dffe731eabf3be87af44f3b8889c00be8119b5e45ea01a1956115f4acfbf"
+    },
+    "physically-stranded-cut-status": {
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "reads": [
+        {
+          "condition": "handler-absent",
+          "exit": 0,
+          "extra_model_calls": 0,
+          "status": "turn-guards: capability: state bridge answered; loop=on stall=on stop=on; pending=loop; cut=unconsumed; recovery=incomplete; terminal=no; reason=none; engineAccess=observed; loopHits=1 stallHits=0 continuations=0/110 compactions=0 host=0/8"
+        },
+        {
+          "condition": "handler-restored",
+          "exit": 0,
+          "extra_model_calls": 0,
+          "status": "turn-guards: capability: state bridge answered; loop=on stall=on stop=on; pending=loop; cut=unconsumed; recovery=incomplete; terminal=no; reason=none; engineAccess=observed; loopHits=1 stallHits=0 continuations=0/110 compactions=0 host=0/8"
+        }
+      ],
+      "scope": "Installed package on the stock Linux CLI with an isolated loopback Messages provider",
+      "command_log_sha256": "ac39bd9faae12cb2216de6559e7a7cfdbc28a0ca3e1e8b6bebc80eb343b680a0",
+      "record_sha256": "a885ebaa149898457f06d6443c47f42ec250d8ddc1fc9203c92b960df818d39b"
+    },
+    "per-guard-native-context-limit": {
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "profiles": {
+        "stock": {
+          "status_codes": [
+            400,
+            200,
+            200,
+            200
+          ],
+          "cli_exit": 0,
+          "is_error": false,
+          "native_finish": "end_turn",
+          "error_visible": false,
+          "main_prompt_on_first_send": true,
+          "stored_provider_error": [],
+          "native_boundaries": 1,
+          "native_stop_cues": 0,
+          "guard_on_wire": false,
+          "tool_calls": 0
+        },
+        "loop": {
+          "status_codes": [
+            400,
+            200,
+            200,
+            200
+          ],
+          "cli_exit": 0,
+          "is_error": false,
+          "native_finish": "end_turn",
+          "error_visible": false,
+          "main_prompt_on_first_send": true,
+          "stored_provider_error": [],
+          "native_boundaries": 1,
+          "native_stop_cues": 0,
+          "guard_on_wire": false,
+          "tool_calls": 0
+        },
+        "stall": {
+          "status_codes": [
+            400,
+            200,
+            200,
+            200
+          ],
+          "cli_exit": 0,
+          "is_error": false,
+          "native_finish": "end_turn",
+          "error_visible": false,
+          "main_prompt_on_first_send": true,
+          "stored_provider_error": [],
+          "native_boundaries": 1,
+          "native_stop_cues": 0,
+          "guard_on_wire": false,
+          "tool_calls": 0
+        },
+        "stop": {
+          "status_codes": [
+            400,
+            200,
+            200,
+            200
+          ],
+          "cli_exit": 0,
+          "is_error": false,
+          "native_finish": "end_turn",
+          "error_visible": false,
+          "main_prompt_on_first_send": true,
+          "stored_provider_error": [],
+          "native_boundaries": 1,
+          "native_stop_cues": 0,
+          "guard_on_wire": false,
+          "tool_calls": 0
+        }
+      },
+      "scope": "Installed package on the stock Linux CLI with an isolated loopback Messages provider",
+      "command_log_sha256": "2038d3f9e51080eddf2ce9c158f5a7d121fed77c51ae8885826aedb417988a3a",
+      "record_sha256": "5d2470beee9f30393af22c98cfe8c905121203a39bfade7397b17ea2bcf90793"
+    },
+    "native-finish-reason-ownership": {
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "conditions": [
+        {
+          "profile": "native",
+          "first_reason": "end_turn",
+          "requests": 1,
+          "exit": 0,
+          "stop_instructions": 0,
+          "stored_reasons": [
+            "end_turn"
+          ],
+          "is_streaming": [
+            true
+          ]
+        },
+        {
+          "profile": "native",
+          "first_reason": "max_tokens",
+          "requests": 2,
+          "exit": 0,
+          "stop_instructions": 0,
+          "stored_reasons": [
+            "max_tokens",
+            "end_turn"
+          ],
+          "is_streaming": [
+            true,
+            true
+          ]
+        },
+        {
+          "profile": "native",
+          "first_reason": null,
+          "requests": 1,
+          "exit": 0,
+          "stop_instructions": 0,
+          "stored_reasons": [
+            null
+          ],
+          "is_streaming": [
+            true
+          ]
+        },
+        {
+          "profile": "installed",
+          "first_reason": "end_turn",
+          "requests": 2,
+          "exit": 0,
+          "stop_instructions": 1,
+          "stored_reasons": [
+            "end_turn",
+            "end_turn"
+          ],
+          "is_streaming": [
+            true,
+            true
+          ]
+        },
+        {
+          "profile": "installed",
+          "first_reason": "max_tokens",
+          "requests": 2,
+          "exit": 0,
+          "stop_instructions": 0,
+          "stored_reasons": [
+            "max_tokens",
+            "end_turn"
+          ],
+          "is_streaming": [
+            true,
+            true
+          ]
+        },
+        {
+          "profile": "installed",
+          "first_reason": null,
+          "requests": 1,
+          "exit": 0,
+          "stop_instructions": 0,
+          "stored_reasons": [
+            null
+          ],
+          "is_streaming": [
+            true
+          ]
+        }
+      ],
+      "scope": "Installed package on the stock Linux CLI with an isolated loopback Messages provider",
+      "command_log_sha256": "0d4b8d3ebad80697abc279d2aa78b88a54513b38cf743ba8ad26ea5a1d234a71",
+      "record_sha256": "763a2974d7aa85db00b08d7a6c69809b9d42930103ea47c8380d57c2e988072e"
+    },
+    "unblocked-task-on-wire": {
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "physical_requests": 7,
+      "successful_native_tools": 5,
+      "native_feedback_count": 1,
+      "names_unblocked_task": true,
+      "names_blocked_task": false,
+      "wire_cues": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "scope": "Installed package on the stock Linux CLI with an isolated loopback Messages provider",
+      "command_log_sha256": "fb7737c5578f5f081d5375e1e8984f049f90be138a1556aca01dcfbab652ea95",
+      "record_sha256": "fb7b7cd5f842228f5e396435d8274350a7f65d1549ebda294dc6f24887e6c904"
+    },
+    "stock-native-task-order": {
+      "bridge_sha256": "0b079766b137e463cf9bbc80434c3bc4b9dc3a9e986ee359be7cfdaf6f52aa3f",
+      "native_list_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "bridge_list_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "expected_owner": true,
+      "physical_requests": 13,
+      "scope": "Installed package on the stock Linux CLI with an isolated loopback Messages provider",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command_log_sha256": "050e034e7878eedb7e6fd39cdc2a634f2338150f95c5280df1ab77dbcbf9dd00",
+      "record_sha256": "605bc0af0bcfe044f82d675807fb6bff299e33a4ecd7fcc28cb47cfc64e3f9f9"
+    },
+    "managed-operator-capability": {
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "provider_sends": 1,
+      "status_sends": 0,
+      "main_step_observed": true,
+      "engine_fetch_observed": false,
+      "status_text": "turn-guards: capability: state bridge answered; loop=on stall=on stop=on; pending=none; terminal=no; reason=none; engineAccess=unobserved; engine request projection unavailable on this step; loopHits=0 stallHits=0 continuations=0/110 compactions=0 host=0/8",
+      "operator_capability_visible": true,
+      "scope": "Installed package on the stock Linux CLI with an isolated loopback Messages provider",
+      "command_log_sha256": "52cc2a3dd6cd2543aa8ce59a28aead3ee0405be09b3e86d60e5218300c6c9069",
+      "record_sha256": "80d1c85384fe71dfc0762b9d0c15f0b5ab5b90706cf54b617b499fdb319dc80a"
+    },
+    "replayed-native-prefix": {
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "copies_per_send": 3,
+      "native": {
+        "exit": 0,
+        "posts": 2,
+        "streaming": [
+          true,
+          true
+        ],
+        "terminals": [
+          false,
+          true
+        ],
+        "stored_copies": [
+          3
+        ],
+        "natural_final": true,
+        "stop_guidance": 0
+      },
+      "installed": {
+        "exit": 0,
+        "posts": 2,
+        "streaming": [
+          true,
+          true
+        ],
+        "terminals": [
+          false,
+          true
+        ],
+        "stored_copies": [
+          3
+        ],
+        "natural_final": true,
+        "stop_guidance": 0
+      },
+      "scope": "Installed package on the stock Linux CLI with an isolated loopback Messages provider",
+      "command_log_sha256": "48b456ce114fa00b1716a147483b0c3bc367dea0b89e2666a7f4f59368325494",
+      "record_sha256": "a52f6a8e111fd0f6aaebfd15a7cd4f037c3436d8dd29f56028b349061f8ab0ff"
+    },
+    "changed-task-snapshot-on-wire": {
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "native_task_created": true,
+      "reconciled_changed_subject": true,
+      "task_remained_open": true,
+      "unrelated": {
+        "physical_requests": 1,
+        "native_stop_cues": 0,
+        "prompt_marked_fresh": false
+      },
+      "explicit_resumption": {
+        "physical_requests": 2,
+        "native_stop_cues": 1,
+        "named_amended_task": true
+      },
+      "scope": "Installed package on the stock Linux CLI with an isolated loopback Messages provider",
+      "command_log_sha256": "74df896990f8c5868b2251e6a195522f497eff19257b2d9dcfe4fe385e19c599",
+      "record_sha256": "4e4d90c9d3179958596c774c6543117e2dd49e8c6be3cfe0618d4e4e34081658"
+    },
+    "refused-engine-receipt-before-cut": {
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "expected_repetitions": 60,
+      "conditions": [
+        {
+          "admission_refused": false,
+          "requests": 2,
+          "socket_closed": true,
+          "native_finish_sent": false,
+          "stored_repetitions": 4,
+          "guidance": 1
+        },
+        {
+          "admission_refused": true,
+          "requests": 1,
+          "socket_closed": false,
+          "native_finish_sent": true,
+          "stored_repetitions": 60,
+          "guidance": 0
+        }
+      ],
+      "scope": "Stock Linux CLI and loopback provider with two local copies of the package. Both copies use the policy-gated Stop. Only the rejection control declines the SQLite admission write.",
+      "command_log_sha256": "a9e53eb06bf5777da259ec96860cc167ddf5ffd5cfd738d1b752a711e6865918",
+      "record_sha256": "8fa7d51f56fa4be065555bf04ab54e4a8a9e36dd2788a008ae1714382027cea9"
+    }
+  },
+  "calibration": {
+    "held_out_controls": 52,
+    "labels_sha256": "8e8fac3f4b72cf29583082fa0b473d7f06b0b01b60204a8d7e21e40de7426de5",
+    "severe_positive_candidates_in_sse": 0,
+    "sse_blocks_examined": 11203,
+    "native_blocks_examined": 39962,
+    "severe_positive_spans_in_native": 0,
+    "limitation": "No independently confirmed severe positive in these searches. Recall for real failures is unmeasured.",
+    "families": {
+      "verbatim": {
+        "real_failure_recall_status": "research-only",
+        "public_protocol_labelled_positives": 3
+      },
+      "near-duplicate": {
+        "real_failure_recall_status": "research-only",
+        "public_protocol_labelled_positives": 0
+      },
+      "low-diversity": {
+        "real_failure_recall_status": "research-only",
+        "public_protocol_labelled_positives": 0
+      },
+      "replacement-glyph": {
+        "real_failure_recall_status": "research-only",
+        "public_protocol_labelled_positives": 0
+      },
+      "whitespace-repeat": {
+        "real_failure_recall_status": "research-only",
+        "public_protocol_labelled_positives": 0
+      },
+      "low-novelty": {
+        "real_failure_recall_status": "research-only",
+        "public_protocol_labelled_positives": 0
+      },
+      "short-intent": {
+        "real_failure_recall_status": "research-only",
+        "public_protocol_labelled_positives": 0
+      },
+      "micro-frame": {
+        "real_failure_recall_status": "research-only",
+        "public_protocol_labelled_positives": 0
+      },
+      "intent-thrash": {
+        "real_failure_recall_status": "research-only",
+        "public_protocol_labelled_positives": 0
+      },
+      "tool-input": {
+        "real_failure_recall_status": "research-only",
+        "public_protocol_labelled_positives": 0
+      }
+    },
+    "control_samples_by_model": {
+      "local-coder": 7,
+      "local-coder-b": 8,
+      "gemini-4-neon": 10,
+      "DeepSeek-V4.1-Flash": 18,
+      "Kimi-K3.1-Pro": 9
+    },
+    "replay-protocol": [
+      "cases=9 positives=3 detected=3 missed=0 negatives=6 false-fires=0"
+    ],
+    "known-clean-corpus": [
+      "cases=52 positives=0 detected=0 missed=0 negatives=52 false-fires=0"
+    ],
+    "task_agent_search": {
+      "source": "Local Claude task-agent transcripts in the subagents directory",
+      "files": 486,
+      "blocks": {
+        "thinking": 41686,
+        "text": 4336
+      },
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "block_sha256": "96c2d936aa16e7f478e415c9dae596b9449057895e02791dd1606418e72e801b",
+          "channel": "thinking",
+          "finish": "tool_use",
+          "four_most_frequent_word_lengths": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "distinct_numerals": 61,
+          "distinct_words": 80,
+          "no_long_contiguous_repeat": true,
+          "severe_failure_status": "unconfirmed"
+        },
+        {
+          "block_sha256": "93e990d7c8fa60bc2909bffe1eb3164328ecb4e7921b0aad48f18b9d2ca18b4c",
+          "channel": "thinking",
+          "finish": "tool_use",
+          "four_most_frequent_word_lengths": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "distinct_numerals": 43,
+          "distinct_words": 187,
+          "no_long_contiguous_repeat": true,
+          "severe_failure_status": "unconfirmed"
+        }
+      ],
+      "confirmed_severe_positives": 0,
+      "limitation": "Both shortlisted reasoning spans contain varying numeric terms and ended with a tool-use finish. Repetition of one-letter tokens after tokenization does not establish a failure. These cases are excluded from positive recall measurements."
+    }
+  },
+  "focused_and_release_checks": [
+    {
+      "id": "plugin-validate",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command": "claude plugin validate .",
+      "exit": 0,
+      "seconds": 0.2,
+      "log_sha256": "055ef75c9b2ffff2b6b35e7d1328e6694bb6e59ffd4ddef9da1a2a9cb26800fd"
+    },
+    {
+      "id": "oracle",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command": "python3 -B -m unittest qa.test_oracle",
+      "exit": 0,
+      "seconds": 0.04,
+      "log_sha256": "ed179141ca6d22c53745f642b3e4de6edccbb4e4cd1ca9439174096fc5e2a7f2"
+    },
+    {
+      "id": "replay-instrument",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command": "node --test qa/replay.test.mjs",
+      "exit": 0,
+      "seconds": 0.95,
+      "log_sha256": "d8a8cb1fe6a0214f0374011d2ba6b6a5d7651dfd5e75d005930054d05cec31fd"
+    },
+    {
+      "id": "replay-protocol",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command": "node qa/replay.mjs --manifest qa/fixtures/replay-manifest.json",
+      "exit": 0,
+      "seconds": 0.05,
+      "log_sha256": "cc186ec5d63159fefbacb3c1713c2bb7c3b2c34bec9ba91f5d7e287fda52f1dc"
+    },
+    {
+      "id": "groups-controls",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command": "python3 -B qa/verify.py controls",
+      "exit": 0,
+      "seconds": 15.39,
+      "log_sha256": "5824275b6cdea508b6eb26bfb9887dc6594417432f85d34bff2340ff9fb7b458"
+    },
+    {
+      "id": "groups-installed",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command": "python3 -B qa/verify.py all",
+      "exit": 0,
+      "seconds": 112.86,
+      "log_sha256": "dde467f3e179b77e08d030af4b501b365f5f95baf0598b75c7c74d5f214322b6"
+    },
+    {
+      "id": "coverage-checker-self-test",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command": "python3 -B qa/check_coverage.py --self-test",
+      "exit": 0,
+      "seconds": 0.15,
+      "log_sha256": "ad86c3b9e139a70fecfde2dfd8a7348c4476b04238c807d5697ebb68fd94d96f"
+    },
+    {
+      "id": "local-status",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.56,
+      "log_sha256": "e7c0b0d1cb37829ca4836e57007fa4c383b019cce92288b6444c4265dbc43309",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "component-loop",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command": "python3 -B qa/verify.py streams --component loop",
+      "exit": 0,
+      "seconds": 0.55,
+      "log_sha256": "2f87d9978a92bbb3ea07a887de488783b8e90ab804626792c1341e0233885744"
+    },
+    {
+      "id": "component-stream",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command": "python3 -B qa/verify.py streams --component stream",
+      "exit": 0,
+      "seconds": 0.09,
+      "log_sha256": "405028cebf48c2e94c666d856373a48885866f7596348d43c0afeae526c0616e"
+    },
+    {
+      "id": "component-request",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command": "python3 -B qa/verify.py requests --component request",
+      "exit": 0,
+      "seconds": 0.11,
+      "log_sha256": "924b7f3d275467dfec1d28013a97d578bf2b1fddc513072db56746c21fbecc15"
+    },
+    {
+      "id": "component-stall",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command": "python3 -B qa/verify.py stalls --component stall",
+      "exit": 0,
+      "seconds": 0.11,
+      "log_sha256": "b5ac24906cc1264e61a1afd85e35d396509e40480024994b0e2c48922f6a9fd8"
+    },
+    {
+      "id": "component-worklist",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command": "python3 -B qa/verify.py worklist --component worklist",
+      "exit": 0,
+      "seconds": 1.48,
+      "log_sha256": "53154434994044cec7781c63d18244ff123f130c8a6d9fa4c36c689c93065605"
+    },
+    {
+      "id": "component-recovery",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command": "python3 -B qa/verify.py lifecycle --component recovery",
+      "exit": 0,
+      "seconds": 0.26,
+      "log_sha256": "d8018def3106d4baa543b3dd2030f29433033736e6c0eebea765051fe4ae92a3"
+    },
+    {
+      "id": "component-transport",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "command": "python3 -B qa/verify.py transport --component transport",
+      "exit": 0,
+      "seconds": 0.21,
+      "log_sha256": "b8f7f216f4da7f1cf5f95f73eb843e0494cea4ffd144d8b83d8c7d659307f5dc"
+    },
+    {
+      "id": "known-clean-corpus",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.15,
+      "log_sha256": "bd0bd5bc737127062a25ed8073bb5676a1e547afe76a88eb70e93a1264c2a8f2",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "loop-partitions",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.17,
+      "log_sha256": "3284d94eb5d35f8fcf87129df4e8512d941ee12f63cc7bf3524b4fcb8d5216a4",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "native-worklist-fixture",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.03,
+      "log_sha256": "3e2b67dfd15788427b21abffcdb60bc7dfbd30c44849a0fb3f20b755422eda7a",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "terminal-shape-fixtures",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.02,
+      "log_sha256": "058119fdad6f7b0bd8ecb0fc0700de4f79b18e980575b34b7ffcff79b8a44063",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "transport-fixtures",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.02,
+      "log_sha256": "5c265036ea5b635c12ac3ce524675c2814628557161a368dc2b05ee78556d28f",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "guard-loop-native",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 1.74,
+      "log_sha256": "90b245f16197e38d799d0279a464af4d3a3e30c7f78d0bb2e233dd505c8e9fb8",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "guard-loop-active",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 1.67,
+      "log_sha256": "538d5804ac2bc061792de7c8a333568e907439daaf16b24878bec96e15b0e6a3",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "guard-stall-native",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.29,
+      "log_sha256": "b9a4ce8596a791e00db77e7cd65e90e8a7024a8c506880741ccea6f128698a19",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "guard-stall-active",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 1.38,
+      "log_sha256": "f8ad2aaddbe5ded6f7c4dbbb910424f19d12b50c98d8d9a1036f0eded474c4aa",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "guard-worklist-native",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.32,
+      "log_sha256": "7b5b4615708ce17734ce482ff4e2d92b5615823ad8a8964017bba0ade6212dfb",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "guard-worklist-active",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 2.0,
+      "log_sha256": "34025eed4aa295e04bab36789b76224f03522d496f444f4099fe718bcc062695",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "compare-loop-native",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.91,
+      "log_sha256": "3119b9aabf009f1999d1d10539fc9364b2720180f3a10f878048886ded69d9d1",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "compare-loop-disabled",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 2.78,
+      "log_sha256": "3399b37f397118821266b4cfffdc8ea8e70da96355c9f06733cd95f03c9e6dcc",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "compare-stall-native",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.91,
+      "log_sha256": "f31cabfea0866b771e50ec3c301c9ef4120cdccc8b02114ca927a5eab4e09a21",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "compare-stall-disabled",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 2.28,
+      "log_sha256": "e0963352cb76bd62ff8303214c01621a7778e8bda205fcb69cce1718e98fdc13",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "compare-stop-native",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.95,
+      "log_sha256": "08e0c7178c2d46f1a08353460910c22d4751b2dc1ca8cc4ab0931bd3c9dcee75",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "compare-stop-disabled",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 2.62,
+      "log_sha256": "db267795ede7994f691d405beaaa1e60d26c7124be84c41787fdb36d4a02243a",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "projection-eof-native",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.29,
+      "log_sha256": "ab76297a10904b8a8e43b4aad994218b5daf316230b6a253d8e373ac4a9d980f",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "projection-eof-active",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 2.65,
+      "log_sha256": "edf9780f29e5290eab226504d39fb9c3c34a7327ce2ac185be3d8852828524da",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "projection-watchdog-native",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.29,
+      "log_sha256": "019d42099113564a2e733a6afca264fdfa45ad5c5bbbfbbae55dd24de8a3c3b4",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "projection-watchdog-active",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 12.06,
+      "log_sha256": "bf459cf90501385190a83108596ba84b6efcafd8c673241e96eb46080002ff0a",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "session-isolation-native",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 1.11,
+      "log_sha256": "b20be3be0fd0c775a238f9b9fa926d9066d4fe0e4da8f631d6dc13f96e880242",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "session-isolation-active",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 3.58,
+      "log_sha256": "eb5106bd236e811e18fd7725f5b6e76717056c8ced152f2f7d110ee4aef5f8cb",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "live-provider-has-remaining-output",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 1.73,
+      "log_sha256": "3c73fc6766caa9f946bff613fae444d81fd06ff54d78116eb4a647b2835f12d0",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "fork-child-explicit-override",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 4.42,
+      "log_sha256": "d693857a41e0028c313e50eb787f017ead4f74c3a52798ccd1e55991f32f36df",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "first-fork-model-turn",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 6.91,
+      "log_sha256": "726080d1f1053fe7ae927d48b4835aeb03ef4a1b85764b37903fb78c012a649d",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "delayed-native-fork",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.78,
+      "log_sha256": "34cda126acbccfc7956ad5bd0abe9beca3995620729b9228d7cb9b667b3a1344",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "fresh-projects-first-prompt",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.31,
+      "log_sha256": "d6149c14ec75895bc489701792197b60154f2d29542f7d83d85c30b81abd426d",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "stock-nine-strikes",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 9.37,
+      "log_sha256": "1d97a6538db5275f958f263b0a919d5ef794b1b59bc6633c217c3bdb3a503002",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "stock-nine-strikes-raised-cap",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 9.39,
+      "log_sha256": "8ec7dcc7c6eed93b052bc0f182875634d2aa365cd2f36d61501ff7be05e70e18",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "stranded-cut-cause",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.02,
+      "log_sha256": "0c2dafd329f9acc1bb22f3bf33b6713d4b941ec7103d4a88a0394f794103a7dd",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "selected-task-on-wire",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 3.18,
+      "log_sha256": "e7503902486917ddfd2052608f29b6c409da54404d00161e2bd5e16293b10c9c",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "exact-selected-task-instruction",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 3.2,
+      "log_sha256": "a22153ee39939f63c029ce1c94b79dc86b66f3276bb3286bb35a374f3b00b6a6",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "unblocked-task-on-wire",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 3.19,
+      "log_sha256": "fb7737c5578f5f081d5375e1e8984f049f90be138a1556aca01dcfbab652ea95",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "changed-task-snapshot-on-wire",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 4.45,
+      "log_sha256": "74df896990f8c5868b2251e6a195522f497eff19257b2d9dcfe4fe385e19c599",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "changed-task-snapshot-policy",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.04,
+      "log_sha256": "19cba5c6e944549381c4cfef35b150e4ba2d11ba12c90cf77a51969c1a359b7c",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "stock-native-task-order",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.87,
+      "log_sha256": "050e034e7878eedb7e6fd39cdc2a634f2338150f95c5280df1ab77dbcbf9dd00",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "managed-operator-capability",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 1.62,
+      "log_sha256": "52cc2a3dd6cd2543aa8ce59a28aead3ee0405be09b3e86d60e5218300c6c9069",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "transactional-step-capability",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.84,
+      "log_sha256": "4b11ad6508efbf86f48f071ebe6027dc5cb39c492ca3f5bba41c268bb7c16ed7",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "admitted-operator-capability",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 2.02,
+      "log_sha256": "a61eef5b02ce23fdee0e0fa790858c0617463f7ad9ef38c944d0964adfdce8b9",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "refused-engine-receipt-before-cut",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 3.65,
+      "log_sha256": "a9e53eb06bf5777da259ec96860cc167ddf5ffd5cfd738d1b752a711e6865918",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "terminal-operator-notice",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 9.37,
+      "log_sha256": "c445c34323b9a6bc125052f311ed3f11a106f738512247e1bb23af402936b96a",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "per-guard-native-context-limit",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 8.9,
+      "log_sha256": "2038d3f9e51080eddf2ce9c158f5a7d121fed77c51ae8885826aedb417988a3a",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "native-finish-reason-ownership",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 1.64,
+      "log_sha256": "0d4b8d3ebad80697abc279d2aa78b88a54513b38cf743ba8ad26ea5a1d234a71",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "replayed-native-prefix",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 1.6,
+      "log_sha256": "48b456ce114fa00b1716a147483b0c3bc367dea0b89e2666a7f4f59368325494",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "physically-stranded-cut-status",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 5.93,
+      "log_sha256": "ac39bd9faae12cb2216de6559e7a7cfdbc28a0ca3e1e8b6bebc80eb343b680a0",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "cut-row-native-receipts",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 3.03,
+      "log_sha256": "3cf7a2dee3966d2ae64653a29a48803fb603f3bb3330c339a5cc8f0141360d74",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "escalation-native-ranges",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.04,
+      "log_sha256": "c88ce12d694808b86809b5286aa7876912ae2886f9884c46cf75fd201d4068e4",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "serial-compaction-cue-counts",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 6.11,
+      "log_sha256": "dd60aa8432b381e566d3b82695af4016ac07215e637188ed1d08188874404a20",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "interactive-compaction-wire",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 6.04,
+      "log_sha256": "a5ed47014ec6a5eff173cd6b78d1a5f11efba38a15bd1033afde2f5e49d99af2",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "terminal-cause-after-restart",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 4.5,
+      "log_sha256": "7fd97cc5ddbb074b1b7e30059fce3d6ace17d5eea47ccb97bb1844183bdc3145",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "resumed-and-forked-wire",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 3.4,
+      "log_sha256": "079891103b1e1692a0bc9f2c47aaf572a05fe590ea8d1e44d07b8443680bd0b3",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "sole-enabled-loop",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 3.45,
+      "log_sha256": "901a57b494227c2907a0945d420d463a3c5432119f3e65c155dc67454c101e88",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "sole-enabled-stall",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 3.16,
+      "log_sha256": "cfa360a2a2cd2c159f33b0279a80bccb5a04e5545593e0e818fa93370cb0b421",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "sole-enabled-stop",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 3.84,
+      "log_sha256": "2fcf5943f77443f997c05fd64f54ce64d13bc06a1f76d23738d4a119879fa20c",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "mixed-guard-settings",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.03,
+      "log_sha256": "91c2de305832d0ce635e3269af5c44a6df27511dbb894087b2c3a93f442edfc0",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "fresh-logical-budget",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.02,
+      "log_sha256": "da6cf7425091a405cdd1b1b6ef1016650cc3b8008baab0f7a2669b1822bd902b",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "native-stop-receipts",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 1.07,
+      "log_sha256": "a11521ac0df001fed6d5fc700ccfc4b02e03c096d36215b3860913333d9a815d",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "historical-trims",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.73,
+      "log_sha256": "946484a4c696184fb7ae16317cd726a2f2269ef2aeb5d06360d19e89960aefa0",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "independent-settings",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.03,
+      "log_sha256": "834862f15e925395037dad2d2043f134590bb6ead471d302d77584f0abcb4899",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "terminal-accounting",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.03,
+      "log_sha256": "2157ff792b12e63a93d79f0358abe884dda0940a033410abed673cdf9da30a21",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "forked-corrections",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.89,
+      "log_sha256": "940cc3d7c8f0f596e295c245b75e39e7e306c0abd678f7561667e3f676d1eb17",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "owned-native-cues",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.62,
+      "log_sha256": "25bd2abc4bb6bf498f789a7878885dd74bb159ed6d2a27c47d3d08d939276922",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "request-mark-owners",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.02,
+      "log_sha256": "9a428d935f8b72bcc027289133313712cd9dd617bc3a297430773d83264fd5e3",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "transaction-races",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.87,
+      "log_sha256": "d4ce044d00143162dbd1caf21cecda42e0604dd88c6453350795182c55a1294e",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "fork-settings",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.45,
+      "log_sha256": "cc0f4c2bc55f5c8019274addba093f5c1c22294dc996c32f7db448ff85f155ca",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "task-credit",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.03,
+      "log_sha256": "a589373fee1d76cd3542320f4523ce05d742edc8c27e4af8196154eb8f4d81ee",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    },
+    {
+      "id": "stale-work",
+      "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+      "exit": 0,
+      "seconds": 0.03,
+      "log_sha256": "63e2328d94f376eda107713a0049dd710e2ecef7d1d52a72e1e8654da22910d6",
+      "scope": "Private independently executed measurement. The log digest identifies the captured result."
+    }
+  ],
+  "active_integrated_recovery": true,
+  "qualification_scope": {
+    "platform": "Linux x86_64",
+    "host": "Stock Claude Code CLI 2.1.332",
+    "provider": "Scripted Messages API on loopback. Cache measurements compare the serialized unchanged prefix. No provider cache-hit or live signature-validation result was measured."
+  }
+}

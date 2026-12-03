@@ -1,0 +1,28 @@
+{
+  "group": "streams",
+  "mode": "installed",
+  "cases": [
+    "legitimate-repetition-installed: clean repeated smoke and native stop_reason unchanged",
+    "legitimate-repetition-installed: protected fenced repetition matches absent baseline",
+    "legitimate-repetition-installed: explicit repetition request completes",
+    "loop-cut-prefix-installed: early peer close before message_stop",
+    "loop-cut-prefix-installed: peer close preceded the scheduled repetition end",
+    "loop-cut-prefix-installed: exactly one cleaned recovery follow-up",
+    "loop-cut-prefix-installed: native full cut prefix retained",
+    "loop-cut-prefix-installed: two interleaved tool inputs delivered",
+    "loop-cut-prefix-installed: two malformed inputs separately terminated",
+    "loop-cut-prefix-installed: incomplete tool inputs have no sentinel effect",
+    "loop-cut-prefix-installed: complete sibling executes exactly once",
+    "loop-cut-prefix-installed: tool/loop close preceded the scheduled repetition end",
+    "loop-cut-prefix-installed: later loop cuts and recovers without prose tool execution"
+  ],
+  "count": 13,
+  "passed": true,
+  "exit": 0,
+  "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+  "command": "python3 -B qa/verify.py streams",
+  "obligations": [
+    "loop-cut-prefix",
+    "legitimate-repetition"
+  ]
+}

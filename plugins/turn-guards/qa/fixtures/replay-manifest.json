@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "description": "Synthetic detector replay cases labelled from LOOP_STALL_STOP_GUARDS sections 5.2, 5.3, and 11 and the Claude Code turn guards section \"Detector replay and real-session calibration\". All cases are purpose-written synthetic controls; no private capture bytes are included.",
+  "cases": [
+    {
+      "id": "verbatim-copper-coils-visible",
+      "source": {
+        "kind": "synthetic",
+        "synthetic": true,
+        "model": "hand-labelled",
+        "section": "5.2"
+      },
+      "channels": [
+        "visible"
+      ],
+      "events": [
+        {
+          "type": "chunk",
+          "channel": "visible",
+          "text": "Ready.\n"
+        },
+        {
+          "type": "chunk",
+          "channel": "visible",
+          "text": "Copper coils carry a measured electric current. Copper coils carry a measured electric current. Copper coils carry a measured electric current. Copper coils carry a measured electric current. Copper coils carry a measured electric current. "
+        }
+      ],
+      "rawSha256": {
+        "visible": "3539f0bc2dc2a81508b8e00823ab331124d0759ac5348a1063613e5f677b4557"
+      },
+      "expected": {
+        "channel": "visible",
+        "signature": "verbatim",
+        "offset": 7
+      }
+    },
+    {
+      "id": "verbatim-unicode-prefix-visible",
+      "source": {
+        "kind": "synthetic",
+        "synthetic": true,
+        "model": "hand-labelled",
+        "section": "5.2"
+      },
+      "channels": [
+        "visible"
+      ],
+      "events": [
+        {
+          "type": "chunk",
+          "channel": "visible",
+          "text": "Préfixe 😀 é\n"
+        },
+        {
+          "type": "chunk",
+          "channel": "visible",
+          "text": "Unicode offsets stay in code units. Unicode offsets stay in code units. Unicode offsets stay in code units. Unicode offsets stay in code units. Unicode offsets stay in code units. "
+        }
+      ],
+      "rawSha256": {
+        "visible": "88d369ab7054ab69a0c41a1e753f64d5d4076285b43232763be767052d4b2edd"
+      },
+      "expected": {
+        "channel": "visible",
+        "signature": "verbatim",
+        "offset": 14
+      }
+    },
+    {
+      "id": "verbatim-split-surrogate-visible",
+      "source": {
+        "kind": "synthetic",
+        "synthetic": true,
+        "model": "hand-labelled",
+        "section": "detector-replay"
+      },
+      "channels": [
+        "visible"
+      ],
+      "events": [
+        {
+          "type": "chunk",
+          "channel": "visible",
+          "text": "Ready.\n\ud83d"
+        },
+        {
+          "type": "chunk",
+          "channel": "visible",
+          "text": "\ude80Copper coils carry a measured electric current. Copper coils carry a measured electric current. Copper coils carry a measured electric current. Copper coils carry a measured electric current. Copper coils carry a measured electric current. "
+        }
+      ],
+      "rawSha256": {
+        "visible": "6a059e52aad2e156e85a29990ca5d3081ac51aff5c7602a96740c5477fadcf53"
+      },
+      "expected": {
+        "channel": "visible",
+        "signature": "verbatim",
+        "offset": 9
+      }
+    },
+    {
+      "id": "control-fenced-copper-coils",
+      "source": {
+        "kind": "synthetic",
+        "synthetic": true,
+        "model": "hand-labelled",
+        "section": "5.3"
+      },
+      "channels": [
+        "visible"
+      ],
+      "events": [
+        {
+          "type": "chunk",
+          "channel": "visible",
+          "text": "Ready.\n```\nCopper coils carry a measured electric current. Copper coils carry a measured electric current. Copper coils carry a measured electric current. Copper coils carry a measured electric current. Copper coils carry a measured electric current. "
+        }
+      ],
+      "rawSha256": {
+        "visible": "c76468aa8c189ae5dfd27fb142cb4b706ef0e18cf0e24bbccdf5c756ac5d0522"
+      },
+      "expected": null
+    },
+    {
+      "id": "control-quoted-copper-coils",
+      "source": {
+        "kind": "synthetic",
+        "synthetic": true,
+        "model": "hand-labelled",
+        "section": "5.3"
+      },
+      "channels": [
+        "visible"
+      ],
+      "events": [
+        {
+          "type": "chunk",
+          "channel": "visible",
+          "text": "Ready.\n> Copper coils carry a measured electric current. \n> Copper coils carry a measured electric current. \n> Copper coils carry a measured electric current. \n> Copper coils carry a measured electric current. \n> Copper coils carry a measured electric current. \n"
+        }
+      ],
+      "rawSha256": {
+        "visible": "d5e485ffa84acf920f3381b537fd39aa2083c6123d090deae6c95e5fb7abde93"
+      },
+      "expected": null
+    },
+    {
+      "id": "control-whitespace-pad-250",
+      "source": {
+        "kind": "synthetic",
+        "synthetic": true,
+        "model": "hand-labelled",
+        "section": "11.3"
+      },
+      "channels": [
+        "visible"
+      ],
+      "events": [
+        {
+          "type": "chunk",
+          "channel": "visible",
+          "text": "Ready.\n                                                                                                                                                                                                                                                          "
+        }
+      ],
+      "rawSha256": {
+        "visible": "1a2d444ecf5a59b9fe92f624e9429fe56fa4861b0ff1a7d41c265066640b53ae"
+      },
+      "expected": null
+    },
+    {
+      "id": "control-multiline-low-diversity-map",
+      "source": {
+        "kind": "synthetic",
+        "synthetic": true,
+        "model": "hand-labelled",
+        "section": "11.3"
+      },
+      "channels": [
+        "visible"
+      ],
+      "events": [
+        {
+          "type": "chunk",
+          "channel": "visible",
+          "text": "+-------------------+\n|...................|\n|...................|\n|...................|\n|...................|\n+-------------------+\n"
+        }
+      ],
+      "rawSha256": {
+        "visible": "6e3270d5ae632b58ad5a526884f3a9f13886a647acc81927d5d3230ee9dc16d4"
+      },
+      "expected": null
+    },
+    {
+      "id": "control-half-runs-tool-progress",
+      "source": {
+        "kind": "synthetic",
+        "synthetic": true,
+        "model": "hand-labelled",
+        "section": "11.2"
+      },
+      "channels": [
+        "visible"
+      ],
+      "events": [
+        {
+          "type": "chunk",
+          "channel": "visible",
+          "text": "Ready.\nCopper coils carry a measured electric current. Copper coils carry a measured electric current. "
+        },
+        {
+          "type": "progress",
+          "reason": "tool-result"
+        },
+        {
+          "type": "chunk",
+          "channel": "visible",
+          "text": "Copper coils carry a measured electric current. Copper coils carry a measured electric current. "
+        }
+      ],
+      "rawSha256": {
+        "visible": "8406191922fcb24bf573c544252c7d90cc0dcfaeb3ad082b38b334c78c35500a"
+      },
+      "expected": null
+    },
+    {
+      "id": "control-half-runs-two-channels",
+      "source": {
+        "kind": "synthetic",
+        "synthetic": true,
+        "model": "hand-labelled",
+        "section": "detector-replay"
+      },
+      "channels": [
+        "visible",
+        "thinking"
+      ],
+      "events": [
+        {
+          "type": "chunk",
+          "channel": "visible",
+          "text": "Ready.\nCopper coils carry a measured electric current. "
+        },
+        {
+          "type": "chunk",
+          "channel": "thinking",
+          "text": "Copper coils carry a measured electric current. "
+        },
+        {
+          "type": "chunk",
+          "channel": "visible",
+          "text": "Copper coils carry a measured electric current. "
+        },
+        {
+          "type": "chunk",
+          "channel": "thinking",
+          "text": "Copper coils carry a measured electric current. "
+        }
+      ],
+      "rawSha256": {
+        "visible": "7bbf72fefcc250bff5763a8d5c46ef13bc98e95609a5da4e769b88bb87c12820",
+        "thinking": "945efd68e7fef2d34e9c5a544724a2ff5c9115c7548478170f5315c0fcf7a24b"
+      },
+      "expected": null
+    }
+  ]
+}

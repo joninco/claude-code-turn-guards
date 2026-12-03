@@ -1,0 +1,29 @@
+{
+  "group": "transport",
+  "mode": "installed",
+  "cases": [
+    "transport-failure installed: clean completion matches with candidate off and on",
+    "transport-failure installed: missing finish retries one streaming POST and completes",
+    "transport-failure installed: no-finish two physical POSTs share one open main turn.step",
+    "transport-failure installed: 529 during recovery replays the identical corrected body",
+    "transport-failure installed: byte-idle stream closes once and retries with ordinary JSON",
+    "transport-failure installed: SSE on the non-streaming retry is rejected",
+    "transport-failure installed: long Bash tool settles once without an idle abort",
+    "transport-failure installed: implicit and explicit background Agent steps overlap without a cut",
+    "transport-failure installed: structured output tool remains unchanged off and on",
+    "transport-failure installed managed: timed 60-copy supported loop draw reaches native stop without a cut under withheld engine HTTP (isolated mount policy; no production organization enrollment claim)",
+    "transport-failure installed managed: local status remains visible with zero model requests",
+    "transport-failure installed managed: a restored stall-shaped response stays intact or gets one bounded local correction under withheld engine HTTP",
+    "transport-failure installed managed: TaskCreate remains available with a successful native task result under withheld engine HTTP",
+    "transport-failure installed: unrestricted supported loop draw closes early and makes one clean recovery",
+    "transport-failure installed: stall=off persists into a resumed session without model POSTs"
+  ],
+  "count": 15,
+  "passed": true,
+  "exit": 0,
+  "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+  "command": "python3 -B qa/verify.py transport",
+  "obligations": [
+    "transport-failure"
+  ]
+}

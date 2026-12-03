@@ -1,0 +1,25 @@
+{
+  "group": "requests",
+  "mode": "controls",
+  "cases": [
+    "transcript-and-wire control: native text mutation is rejected by the ordered-view check",
+    "transcript-and-wire control: leaked recovery cue on a later step is rejected",
+    "transcript-and-wire control: retry with the cue omitted is rejected",
+    "transcript-and-wire control: recovery projection rejects an untrimmed native stall",
+    "transcript-and-wire control: recovery projection rejects a cue leaked into a later send",
+    "transcript-and-wire control: recovery projection rejects a physical recovery send without its cue",
+    "transcript-and-wire control: stock no-plugin recovery made one POST and cannot satisfy the six-POST acceptance",
+    "transcript-and-wire control: unguarded stall made exactly one POST with no tool effect",
+    "transcript-and-wire control: wrong tool-result id rejected by the mock Messages provider (1 admitted POSTs, 3 rejected continuation POSTs)",
+    "transcript-and-wire control: altered fixture signature rejected by the mock Messages provider (1 admitted POSTs, 3 rejected continuation POSTs)"
+  ],
+  "count": 10,
+  "passed": true,
+  "exit": 0,
+  "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+  "command": "python3 -B qa/verify.py requests --control",
+  "obligations": [
+    "transcript-and-wire"
+  ],
+  "controls_passed": true
+}

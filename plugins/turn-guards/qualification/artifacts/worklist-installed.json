@@ -1,0 +1,22 @@
+{
+  "group": "worklist",
+  "mode": "installed",
+  "cases": [
+    "fresh-open-work installed: false final resumed through followup naming native task #1",
+    "fresh-open-work installed: 'Updated task #1 status' closed the last native item with exactly four requests",
+    "fresh-open-work installed: changed-task-snapshot: one unrelated physical send produced no fresh Stop feedback and kept the updated task open; the affirmative continuation made two physical sends and one new Stop cue naming the updated task",
+    "completion-credit installed: verified completion of one of two native tasks added exactly ten Stop continuations (22 versus 12)",
+    "completion-credit installed: exhaustion stayed within the explicit host cap and at most two closeouts (2)",
+    "fresh-open-work installed: approval question: stopped with the native task still open",
+    "fresh-open-work installed: clean no-list: clean stop without a fabricated work list"
+  ],
+  "count": 7,
+  "passed": true,
+  "exit": 0,
+  "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+  "command": "python3 -B qa/verify.py worklist",
+  "obligations": [
+    "fresh-open-work",
+    "completion-credit"
+  ]
+}

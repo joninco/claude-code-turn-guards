@@ -1,0 +1,20 @@
+{
+  "name": "joninco-turn-guards",
+  "description": "Claude Code plugins for detecting and recovering interrupted or repeated turns.",
+  "owner": {
+    "name": "joninco"
+  },
+  "plugins": [
+    {
+      "name": "turn-guards",
+      "source": "./plugins/turn-guards",
+      "description": "Interrupt repeated output, recover stalled responses, and continue verified open tasks in Claude Code.",
+      "author": {
+        "name": "joninco",
+        "url": "https://github.com/joninco"
+      },
+      "repository": "https://github.com/joninco/claude-code-turn-guards",
+      "license": "MIT"
+    }
+  ]
+}

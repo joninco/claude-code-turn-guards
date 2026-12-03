@@ -1,0 +1,21 @@
+{
+  "group": "stalls",
+  "mode": "controls",
+  "cases": [
+    "stalled-stop-shapes control: stock no-plugin colon tail stops prematurely in one actual request",
+    "stalled-stop-shapes control: stock clean completion is accepted unchanged in one actual request",
+    "stalled-stop-shapes control: fabricated cue without a native recovered row is rejected",
+    "stalled-stop-shapes control: reference tool-calling recovery is accepted",
+    "stalled-stop-shapes control: direct real-tool equivalents are accepted",
+    "stalled-stop-shapes control: markup echoes, execution claims, and neutral continuations are rejected"
+  ],
+  "count": 6,
+  "passed": true,
+  "exit": 0,
+  "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+  "command": "python3 -B qa/verify.py stalls --control",
+  "obligations": [
+    "stalled-stop-shapes"
+  ],
+  "controls_passed": true
+}

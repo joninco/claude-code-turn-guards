@@ -1,0 +1,21 @@
+{
+  "group": "stalls",
+  "mode": "installed",
+  "cases": [
+    "stalled-stop-shapes installed: colon tail receives neutral feedback and one actual recovery request",
+    "stalled-stop-shapes installed: transcript retains the raw colon while the follow-up request carries its trimmed prefix",
+    "stalled-stop-shapes installed: leaked-call feedback requires an actual tool and preserves one native effect",
+    "stalled-stop-shapes installed: stored leaked markup stays native while the following requests use the trimmed prefix",
+    "stalled-stop-shapes installed: clean complete sentence remains unchanged without an extra request",
+    "stalled-stop-shapes installed: empty after neutral correction ends without a second plugin steer",
+    "stalled-stop-shapes installed: persisted empty row and native empty-output fallback are distinguished from plugin recovery"
+  ],
+  "count": 7,
+  "passed": true,
+  "exit": 0,
+  "build_sha256": "6207a0fdb9a7c1a5d28d0f7d6b17f2006b02b5ad21b0ecaeb19870172fa1783f",
+  "command": "python3 -B qa/verify.py stalls",
+  "obligations": [
+    "stalled-stop-shapes"
+  ]
+}
